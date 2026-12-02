@@ -8,9 +8,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap"
     rel="stylesheet"
   />
+  <link rel="preload" as="image" href="assets/video/hero-bg-poster.jpg" fetchpriority="high" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -124,10 +125,11 @@
           muted
           loop
           playsinline
+          preload="auto"
           poster="assets/video/hero-bg-poster.jpg"
         >
-          <source src="assets/video/hero-bg.webm" type="video/webm" />
           <source src="assets/video/hero-bg.mp4" type="video/mp4" />
+          <source src="assets/video/hero-bg.webm" type="video/webm" />
         </video>
       </div>
       <div class="container">
@@ -209,7 +211,7 @@
         <div class="tasks-grid" id="protocols">
           <article class="task-card">
             <div class="task-photo-box">
-              <img src="assets/bredent_med/clinical-immediate.jpg" alt="Немедленное протезирование bredent SKY" loading="lazy" />
+              <img src="assets/bredent_med/clinical-immediate.webp" alt="Немедленное протезирование bredent SKY" loading="lazy" decoding="async" />
             </div>
             <span class="task-role">Немедленная нагрузка</span>
             <h3>Немедленное протезирование</h3>
@@ -225,7 +227,7 @@
 
           <article class="task-card accent-magenta">
             <div class="task-photo-box">
-              <img src="assets/bredent_med/clinical-no-graft.jpg" alt="Имплантация без костной пластики copaSKY" loading="lazy" />
+              <img src="assets/bredent_med/clinical-no-graft.webp" alt="Имплантация без костной пластики copaSKY" loading="lazy" decoding="async" />
             </div>
             <span class="task-role">Дефицит кости · 5,2 мм и Ø 3,0</span>
             <h3>Имплантация без костной пластики</h3>
@@ -241,7 +243,7 @@
 
           <article class="task-card">
             <div class="task-photo-box">
-              <img src="assets/bredent_med/clinical-stability.jpg" alt="Максимальная первичная стабильность blueSKY" loading="lazy" />
+              <img src="assets/bredent_med/clinical-stability.webp" alt="Максимальная первичная стабильность blueSKY" loading="lazy" decoding="async" />
             </div>
             <span class="task-role">Grade 4 KV · Поверхность OCS®</span>
             <h3>Максимальная первичная стабильность</h3>
@@ -257,7 +259,7 @@
 
           <article class="task-card accent-obsidian">
             <div class="task-photo-box">
-              <img src="assets/bredent_med/clinical-metalfree.jpg" alt="Безметалловая имплантация whiteSKY" loading="lazy" />
+              <img src="assets/bredent_med/clinical-metalfree.webp" alt="Безметалловая имплантация whiteSKY" loading="lazy" decoding="async" />
             </div>
             <span class="task-role">Цирконий 2-го поколения</span>
             <h3>Безметалловая имплантация</h3>
@@ -273,7 +275,7 @@
 
           <article class="task-card accent-green">
             <div class="task-photo-box">
-              <img src="assets/bredent_med/clinical-digital.jpg" alt="Уникальная ортопедия BioHPP elegance и CAD/CAM" loading="lazy" />
+              <img src="assets/bredent_med/clinical-digital.webp" alt="Уникальная ортопедия BioHPP elegance и CAD/CAM" loading="lazy" decoding="async" />
             </div>
             <span class="task-role">BioHPP® elegance · CAD/CAM</span>
             <h3>Уникальная ортопедия для сложных случаев</h3>
@@ -289,7 +291,7 @@
 
           <article class="task-card accent-magenta">
             <div class="task-photo-box">
-              <img src="assets/bredent_med/clinical-allon4.jpg" alt="Полная адентия SKY fast & fixed" loading="lazy" />
+              <img src="assets/bredent_med/clinical-allon4.webp" alt="Полная адентия SKY fast & fixed" loading="lazy" decoding="async" />
             </div>
             <span class="task-role">Тотальная реабилитация</span>
             <h3>Полная адентия</h3>
@@ -321,7 +323,7 @@
         <div class="five-lines-grid">
           <a href="copasky.html" class="five-line-card">
             <div class="five-line-top">
-              <img src="assets/bredent_med/copasky-ultrashort.png" alt="copaSKY короткий 5,2 мм" loading="lazy" />
+              <img src="assets/bredent_med/copasky-ultrashort.webp" alt="copaSKY короткий 5,2 мм" loading="lazy" decoding="async" />
             </div>
             <div class="five-line-body">
               <h3>copaSKY короткий</h3>
@@ -335,7 +337,7 @@
 
           <a href="copasky.html#sizes" class="five-line-card">
             <div class="five-line-top">
-              <img src="assets/bredent_med/copasky.png" alt="copaSKY длинный и узкий Ø 3,0 мм" loading="lazy" />
+              <img src="assets/bredent_med/copasky.webp" alt="copaSKY длинный и узкий Ø 3,0 мм" loading="lazy" decoding="async" />
             </div>
             <div class="five-line-body">
               <h3>copaSKY длинный</h3>
@@ -349,7 +351,7 @@
 
           <a href="sky-titanium.html" class="five-line-card">
             <div class="five-line-top">
-              <img src="assets/bredent_med/bluesky-implants.png" alt="blue/narrow SKY" loading="lazy" />
+              <img src="assets/bredent_med/bluesky-implants.webp" alt="blue/narrow SKY" loading="lazy" decoding="async" />
             </div>
             <div class="five-line-body">
               <h3>blue/narrow SKY</h3>
@@ -363,7 +365,7 @@
 
           <a href="sky-titanium.html#titanium-tables" class="five-line-card">
             <div class="five-line-top">
-              <img src="assets/bredent_med/classicsky.png" alt="classicSKY" loading="lazy" />
+              <img src="assets/bredent_med/classicsky.webp" alt="classicSKY" loading="lazy" decoding="async" />
             </div>
             <div class="five-line-body">
               <h3>classicSKY</h3>
@@ -377,7 +379,7 @@
 
           <a href="whitesky.html" class="five-line-card">
             <div class="five-line-top">
-              <img src="assets/bredent_med/whitesky.png" alt="whiteSKY Tissue Line и Alveo Line" loading="lazy" />
+              <img src="assets/bredent_med/whitesky.webp" alt="whiteSKY Tissue Line и Alveo Line" loading="lazy" decoding="async" />
             </div>
             <div class="five-line-body">
               <h3>whiteSKY</h3>
@@ -466,7 +468,7 @@
         <div class="specialists-grid">
           <article class="spec-card">
             <div class="spec-head">
-              <img class="spec-avatar" src="assets/bredent_med/doc-kalinin.png" alt="Юрий Сергеевич Калинин" />
+              <img class="spec-avatar" src="assets/bredent_med/doc-kalinin.webp" alt="Юрий Сергеевич Калинин" decoding="async" />
               <div>
                 <h3>Юрий Сергеевич Калинин</h3>
                 <div class="spec-clinic">Эстетическая и функциональная стоматология бизнес-класса «KALININ DENTISTRY», г. Москва</div>
@@ -480,7 +482,7 @@
 
           <article class="spec-card">
             <div class="spec-head">
-              <img class="spec-avatar" src="assets/bredent_med/doc-shabalin.png" alt="Эдуард Анатольевич Шабалин" />
+              <img class="spec-avatar" src="assets/bredent_med/doc-shabalin.webp" alt="Эдуард Анатольевич Шабалин" decoding="async" />
               <div>
                 <h3>Эдуард Анатольевич Шабалин</h3>
                 <div class="spec-clinic">«ЭDEM стоматологические решения», г. Новосибирск</div>
@@ -494,7 +496,7 @@
 
           <article class="spec-card">
             <div class="spec-head">
-              <img class="spec-avatar" src="assets/bredent_med/doc-khutsaev.png" alt="Чивимагомед Надиршахович Хуцаев" />
+              <img class="spec-avatar" src="assets/bredent_med/doc-khutsaev.webp" alt="Чивимагомед Надиршахович Хуцаев" decoding="async" />
               <div>
                 <h3>Чивимагомед Надиршахович Хуцаев</h3>
                 <div class="spec-clinic">Стоматологическая поликлиника «Эстедент», г. Махачкала</div>
@@ -508,7 +510,7 @@
 
           <article class="spec-card">
             <div class="spec-head">
-              <img class="spec-avatar" src="assets/bredent_med/doc-shamray.png" alt="Алексей Николаевич Шамрай" />
+              <img class="spec-avatar" src="assets/bredent_med/doc-shamray.webp" alt="Алексей Николаевич Шамрай" decoding="async" />
               <div>
                 <h3>Алексей Николаевич Шамрай</h3>
                 <div class="spec-clinic">Клиника «Дентал-Арт», г. Симферополь</div>

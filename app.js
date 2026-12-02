@@ -1,4 +1,14 @@
 (() => {
+  // 0. Floating sticky header elevation on scroll
+  const siteHeader = document.getElementById("siteHeader");
+  if (siteHeader) {
+    const onScroll = () => {
+      siteHeader.classList.toggle("scrolled", window.scrollY > 40);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
   // 1. Mobile navigation drawer
   const mobileToggle = document.getElementById("mobileToggle");
   const navLinks = document.getElementById("navLinks");
