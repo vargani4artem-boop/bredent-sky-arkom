@@ -3,11 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SKY Implant System — bredent medical в России | Эксклюзивный дистрибьютор АРКОМ</title>
-  <meta
-    name="description"
-    content="Премиальная немецкая система имплантации bredent medical SKY для хирургов и ортопедов. Ультракороткие copaSKY 5,2 мм и Ø3,0 мм, циркониевые whiteSKY 2-го поколения, амортизирующая ортопедия BioHPP elegance и SKY fast & fixed. Официальный каталог АРКОМ 2026."
-  />
+  <title>SKY Implant System — bredent medical в России | АРКОМ</title>
+  <meta name="description" content="Премиальная немецкая система имплантации bredent medical SKY для хирургов и ортопедов. Официальный каталог АРКОМ 2026." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -17,19 +14,21 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- ==================== TOP BREDENT × ARKOM CO-BRANDING STRIP ==================== -->
+  <!-- ==================== TOP BREDENT × ARKOM CO-BRANDING BAR ==================== -->
   <div class="cobrand-bar">
     <div class="container cobrand-inner">
       <div class="cobrand-left">
-        <img
-          class="cobrand-bredent-logo"
-          src="assets/logos/bredent-medical-logo.png"
-          alt="bredent medical — Made in Germany"
-        />
+        <a href="index.html" aria-label="bredent medical — на главную">
+          <img
+            class="cobrand-bredent-logo"
+            src="assets/logos/bredent-medical-logo.png"
+            alt="bredent medical — Made in Germany"
+          />
+        </a>
         <span class="cobrand-tagline">Dental Innovations Since 1974 · Сделано в Германии</span>
       </div>
       <div class="cobrand-right">
-        <a href="#arkom" class="cobrand-arkom-pill" title="Официальный эксклюзивный дистрибьютор в России">
+        <a href="arkom-academy.html" class="cobrand-arkom-pill" title="Официальный эксклюзивный дистрибьютор в России">
           <span>Эксклюзивный дистрибьютор в РФ</span>
           <img src="assets/logos/arkom-logo-dark.svg" alt="АРКОМ" />
         </a>
@@ -38,10 +37,10 @@
     </div>
   </div>
 
-  <!-- ==================== STICKY DARK PRECISION HEADER ==================== -->
+  <!-- ==================== STICKY MULTI-PAGE HEADER ==================== -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#top" class="sky-brand" aria-label="SKY Implant System — bredent medical">
+      <a href="index.html" class="sky-brand" aria-label="SKY Implant System — Главная">
         <img
           src="assets/logos/sky-logo-white.png"
           alt="SKY Implant System"
@@ -50,18 +49,52 @@
         <span class="sky-brand-meta">Для хирургов<br />и ортопедов</span>
       </a>
 
-      <nav class="nav-links" id="navLinks" aria-label="Основная навигация">
-        <a href="#tasks">Клинические задачи</a>
-        <a href="#lineups">Линейки 2026</a>
-        <a href="#engineering">Инженерия</a>
-        <a href="#prosthetics">Ортопедия BioHPP</a>
-        <a href="#whitesky">Цирконий whiteSKY</a>
-        <a href="#protocols">Протоколы PDF</a>
-        <a href="#arkom">АРКОМ × Academy</a>
+      <nav class="nav-links" id="navLinks" aria-label="Основная навигация сайта">
+        <a href="index.html" class="active">Главная</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger">
+            Системы имплантатов <span style="font-size:10px; opacity:.75;">▾</span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="copasky.html">
+              <strong>copaSKY (5,2 мм · Ø 3,0–6,0)</strong>
+              <span>Ультракороткие и узкие · Bone Growth Concept</span>
+            </a>
+            <a href="sky-titanium.html">
+              <strong>blueSKY · classicSKY · narrowSKY</strong>
+              <span>Титановые линейки Grade 4 KV · Torx®</span>
+            </a>
+            <a href="whitesky.html">
+              <strong>whiteSKY Alveo Line &amp; Tissue Line</strong>
+              <span>Циркониевые имплантаты 2-го поколения</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger">
+            Ортопедия и концепции <span style="font-size:10px; opacity:.75;">▾</span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="biohpp.html">
+              <strong>BioHPP® elegance</strong>
+              <span>Гибридные абатменты Off-Peak · 1 абатмент навсегда</span>
+            </a>
+            <a href="fast-and-fixed.html">
+              <strong>SKY fast &amp; fixed · SKY uni.cone</strong>
+              <span>Полные дуги за 1 день · боковая фиксация 4,0 мм</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="protocols.html">Протоколы и 3D</a>
+        <a href="arkom-academy.html">АРКОМ × Academy</a>
+        <a href="contacts.html">Контакты</a>
       </nav>
 
       <div class="header-actions">
-        <a href="#request" class="btn btn-cream btn-sm">Запросить прайс</a>
+        <button type="button" class="btn btn-cream btn-sm" data-callback-open>Консультация</button>
         <button
           class="mobile-toggle"
           id="mobileToggle"
@@ -80,1343 +113,449 @@
   </header>
 
   <main id="top">
-    <!-- ==================== HERO ==================== -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
+
+    <!-- ==================== 1. HERO WITH SPINNING 3D IMPLANT VIDEO ==================== -->
+    <section class="hero--video">
+      <div class="hero__media" aria-hidden="true">
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="assets/video/hero-bg-poster.jpg"
+        >
+          <source src="assets/video/hero-bg.webm" type="video/webm" />
+          <source src="assets/video/hero-bg.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="container">
+        <div class="hero-content">
           <div class="hero-eyebrow">
             bredent medical (Германия) × АРКОМ (Россия) · Официальный каталог 2026
           </div>
-
-          <h1>
-            Немецкая система имплантации для <em>немедленной нагрузки</em> и сложных клинических задач
-          </h1>
-
-          <p class="hero-lead">
-            <strong>SKY Implant System</strong> решает задачи, где стандартные системы требуют сложных
-            аугментаций: ультракороткие <strong>copaSKY 5,2&nbsp;мм</strong> и узкие <strong>Ø&nbsp;3,0&nbsp;мм</strong>,
-            физиологичная амортизирующая ортопедия <strong>BioHPP® elegance</strong>, единственные
-            циркониевые имплантаты <strong>whiteSKY</strong> с 10–16-летней доказательной базой и
-            единый хирургический набор <strong>One for All</strong>.
+          <h1>Имплантационная система bredent SKY</h1>
+          <p class="hero-subtitle">
+            Имплантаты, ортопедические компоненты и протоколы
           </p>
-
-          <div class="hero-ctas">
-            <a href="#tasks" class="btn btn-magenta">Подобрать решение под клиническую задачу</a>
-            <a href="#request" class="btn btn-ghost-dark">Получить каталог 2026 и прайс</a>
+          <div class="hero-ctas" style="margin-bottom:0;">
+            <a href="#clinical-tasks" class="btn btn-magenta">Клинические задачи</a>
+            <button type="button" class="btn btn-cream" data-callback-open>Консультация</button>
+            <a href="protocols.html" class="btn btn-ghost-dark">Протоколы и 7 PDF</a>
           </div>
-
-          <div class="hero-proof-grid">
-            <div class="hero-proof-item">
-              <strong>&gt; 30 Нсм / 65 ISQ</strong>
-              <span>первичная стабильность в 90% случаев для немедленной нагрузки</span>
+          <div class="hero-seals-row">
+            <div class="seal-pill">
+              <img src="assets/images/badge-clean-implant-dark.png" alt="CleanImplant 2025-2027" />
+              <span>CleanImplant 2025–2027</span>
             </div>
-            <div class="hero-proof-item">
-              <strong>5,2 мм · Ø 3,0 мм</strong>
-              <span>уникальные размеры copaSKY без синус-лифтинга и пластики кости</span>
-            </div>
-            <div class="hero-proof-item">
-              <strong>810–860 МПа</strong>
-              <span>чистый холоднотянутый титан Grade 4 KV без Al и V</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-stage">
-          <div class="hero-render-frame js-zoomable" data-caption="Концепция роста костной ткани (Bone Growth Concept) — система SKY Implant System">
-            <img
-              src="assets/images/hero-copasky-cutaway.jpg"
-              alt="3D-рендер имплантата bredent SKY Bone Growth Concept с обратным конусом"
-            />
-            <div class="hero-badges-float">
-              <div class="seal-pill">
-                <img src="assets/images/badge-clean-implant-dark.png" alt="CleanImplant Trusted Quality 2025-2027" />
-                <span>CleanImplant 2025–2027</span>
-              </div>
-              <div class="seal-pill">
-                <img src="assets/images/badge-bone-growth-dark.png" alt="Bone Growth Concept" />
-                <span>Bone Growth Concept</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-caption-strip">
-            <div class="mini-dark-card">
-              <span>Каждые 11 минут в мире</span>
-              <p>Устанавливается и немедленно протезируется один имплантат SKY (&gt;30% кейсов — немедленная нагрузка)</p>
-            </div>
-            <div class="mini-dark-card steel">
-              <span>Единая хирургия и логистика</span>
-              <p>1 набор One for All на все линейки SKY + эксклюзивная поддержка и обучение в России от АРКОМ</p>
+            <div class="seal-pill">
+              <img src="assets/images/badge-bone-growth-dark.png" alt="Bone Growth Concept" />
+              <span>Bone Growth Concept</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== CLINICAL TASK NAVIGATOR ==================== -->
-    <section class="block" id="tasks">
+    <!-- ==================== 2. 4 ADVANTAGE CARDS (01 - 04) ==================== -->
+    <section class="block block-surface" id="advantages" style="padding: 58px 0;">
+      <div class="container">
+        <div class="metric-four-grid">
+          <a href="arkom-academy.html" class="metric-adv-card">
+            <span class="metric-adv-num">01</span>
+            <h3>+25 лет</h3>
+            <p>компетентность специалистов и инновации</p>
+            <span class="metric-adv-link">Подробнее →</span>
+          </a>
+
+          <a href="sky-titanium.html" class="metric-adv-card">
+            <span class="metric-adv-num">02</span>
+            <h3>&gt;99%</h3>
+            <p>быстрая и прогнозируемая остеоинтеграция</p>
+            <span class="metric-adv-link">Подробнее →</span>
+          </a>
+
+          <a href="protocols.html" class="metric-adv-card">
+            <span class="metric-adv-num">03</span>
+            <h3>1 набор</h3>
+            <p>единая хирургическая логика для всех линеек</p>
+            <span class="metric-adv-link">Подробнее →</span>
+          </a>
+
+          <a href="copasky.html" class="metric-adv-card">
+            <span class="metric-adv-num">04</span>
+            <h3>1 платформа</h3>
+            <p>простая ортопедия для всех диаметров имплантатов</p>
+            <span class="metric-adv-link">Подробнее →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SYSTEM INTRO + 6 CLINICAL TASKS ==================== -->
+    <section class="block" id="clinical-tasks">
       <div class="container">
         <div class="section-head">
-          <div class="section-kicker">Клинический навигатор для врачей</div>
-          <h2>Какие задачи хирурга и ортопеда решает система bredent SKY</h2>
+          <div class="section-kicker">SKY Implant System · Протоколы и клинические задачи</div>
+          <h2>Одна система. Разные клинические задачи.</h2>
           <p>
-            Мы собрали систему вокруг реальных клинических вызовов: от выраженной атрофии и
-            полной адентии до безметалловой эстетики и одноэтапного протезирования без травмы десны.
+            Выбор имплантата, хирургический этап и протезирование связаны между собой. В портфеле
+            bredent SKY — решения для разных анатомических условий и подходов к восстановлению зубов:
+            от немедленной нагрузки до имплантации без костной пластики.
           </p>
         </div>
 
-        <div class="tasks-grid">
-          <article class="task-card accent-magenta">
-            <span class="task-role">Хирургия · Дефицит высоты кости</span>
-            <h3>Отказ от синус-лифтинга и вертикальной аугментации</h3>
+        <div class="tasks-grid" id="protocols">
+          <article class="task-card">
+            <div class="task-photo-box">
+              <img src="assets/bredent_med/clinical-immediate.jpg" alt="Немедленное протезирование bredent SKY" loading="lazy" />
+            </div>
+            <span class="task-role">Немедленная нагрузка</span>
+            <h3>Немедленное протезирование</h3>
             <p>
-              При дефиците высоты кости у пазухи или нижнечелюстного нерва риск неудачи вертикальной
-              аугментации превышает 10%, а перфорации синуса — 20–30%. Ультракороткие имплантаты
-              <strong>5,2&nbsp;мм</strong> и обратный конус решают задачу без костной пластики.
+              Протоколы немедленной нагрузки и протезирования — восстановление функции и эстетики за
+              один визит, без периода ожидания остеоинтеграции.
             </p>
             <div class="task-solution">
-              <strong>copaSKY 5,2 мм (Ø 4,0–6,0)</strong>
-              <button type="button" class="task-jump" data-jump-tab="copasky">Смотреть линейку →</button>
+              <strong>SKY fast &amp; fixed · BioHPP®</strong>
+              <a href="fast-and-fixed.html" class="task-jump">Подробнее →</a>
             </div>
           </article>
 
           <article class="task-card accent-magenta">
-            <span class="task-role">Хирургия · Узкий гребень ≤ 6 мм</span>
-            <h3>Имплантация в узкий альвеолярный гребень без расщепления</h3>
+            <div class="task-photo-box">
+              <img src="assets/bredent_med/clinical-no-graft.jpg" alt="Имплантация без костной пластики copaSKY" loading="lazy" />
+            </div>
+            <span class="task-role">Дефицит кости · 5,2 мм и Ø 3,0</span>
+            <h3>Имплантация без костной пластики</h3>
             <p>
-              При ширине гребня <strong>≤&nbsp;6&nbsp;мм</strong> или ограниченном мезиодистальном
-              пространстве узкие имплантаты из холоднотянутого титана Grade&nbsp;4&nbsp;KV (810–860&nbsp;МПа)
-              выдерживают полноценную нагрузку без компромисса по прочности.
+              Решения для работы в условиях дефицита костной ткани — без синус-лифтинга и
+              направленной костной регенерации, опора на собственную кость пациента.
             </p>
             <div class="task-solution">
-              <strong>copaSKY Ø 3,0 · narrowSKY Ø 3,5 N</strong>
-              <button type="button" class="task-jump" data-jump-tab="copasky">Размеры и REF →</button>
+              <strong>copaSKY 5,2 мм · Ø 3,0</strong>
+              <a href="copasky.html" class="task-jump">Подробнее →</a>
             </div>
           </article>
 
           <article class="task-card">
-            <span class="task-role">Хирургия + Ортопедия · Полная адентия</span>
-            <h3>Несъёмный мост на 4–6 имплантатах за один день</h3>
-            <p>
-              Удаление несостоятельных зубов, наклонная установка дистальных имплантатов в обход
-              пазухи/нерва и немедленная фиксация моста с угловыми абатментами <strong>0°–50°</strong>
-              и боковым трансверзальным винтом. Проверено на <strong>&gt;100&nbsp;000 пациентов</strong>.
-            </p>
-            <div class="task-solution">
-              <strong>SKY fast &amp; fixed + uni.cone</strong>
-              <a href="#fastfixed" class="task-jump">Протокол →</a>
+            <div class="task-photo-box">
+              <img src="assets/bredent_med/clinical-stability.jpg" alt="Максимальная первичная стабильность blueSKY" loading="lazy" />
             </div>
-          </article>
-
-          <article class="task-card accent-green">
-            <span class="task-role">Ортопедия · Немедленная нагрузка</span>
-            <h3>Одноэтапная терапия без травмы десны и перегрузки имплантата</h3>
+            <span class="task-role">Grade 4 KV · Поверхность OCS®</span>
+            <h3>Максимальная первичная стабильность</h3>
             <p>
-              Абатмент <strong>BioHPP® elegance</strong> устанавливается сразу при операции и больше
-              не выкручивается. По данным Университета UCAM это <strong>в 3 раза снижает потерю кости</strong>,
-              а полимер с эластичностью кости гасит пиковые нагрузки (Off-Peak).
+              Геометрия имплантата и протоколы препарирования обеспечивают высокую первичную
+              стабильность в любом типе кости — основа для немедленной нагрузки.
             </p>
             <div class="task-solution">
-              <strong>BioHPP® elegance</strong>
-              <a href="#prosthetics" class="task-jump">Подробнее →</a>
+              <strong>blueSKY · classicSKY</strong>
+              <a href="sky-titanium.html" class="task-jump">Подробнее →</a>
             </div>
           </article>
 
           <article class="task-card accent-obsidian">
-            <span class="task-role">Эстетика · Безметалловая имплантология</span>
-            <h3>Тонкий биотип, аллергия на титан и максимальная красно-белая эстетика</h3>
+            <div class="task-photo-box">
+              <img src="assets/bredent_med/clinical-metalfree.jpg" alt="Безметалловая имплантация whiteSKY" loading="lazy" />
+            </div>
+            <span class="task-role">Цирконий 2-го поколения</span>
+            <h3>Безметалловая имплантация</h3>
             <p>
-              Монолитные циркониевые имплантаты 2-го поколения без микрощели и металла:
-              <strong>Alveo Line</strong> мгновенно заполняет лунку после удаления, а
-              <strong>Tissue Line</strong> создаёт пространство для идеального контура мягких тканей.
+              Циркониевые имплантаты whiteSKY для пациентов с аллергией на металлы и высокими
+              эстетическими требованиями в зоне улыбки.
             </p>
             <div class="task-solution">
               <strong>whiteSKY AL &amp; TL</strong>
-              <a href="#whitesky" class="task-jump">Цирконий 2.0 →</a>
+              <a href="whitesky.html" class="task-jump">Подробнее →</a>
             </div>
           </article>
 
-          <article class="task-card">
-            <span class="task-role">Цифра · Навигация и CAD/CAM</span>
-            <h3>Полный цифровой протокол и одна втулка для 3D-шаблонов</h3>
+          <article class="task-card accent-green">
+            <div class="task-photo-box">
+              <img src="assets/bredent_med/clinical-digital.jpg" alt="Уникальная ортопедия BioHPP elegance и CAD/CAM" loading="lazy" />
+            </div>
+            <span class="task-role">BioHPP® elegance · CAD/CAM</span>
+            <h3>Уникальная ортопедия для сложных случаев</h3>
             <p>
-              Хирургическая навигация <strong>SKY pro guide</strong> использует единую направляющую
-              втулку для всех инструментов (Ø&nbsp;3,5–4,5&nbsp;мм), а библиотеки ортопедии открыты
-              для <strong>exoCAD, 3Shape, DentalWings, CEREC, Real GUIDE и Авантис</strong>.
+              Индивидуальные абатменты и CAD/CAM-решения bredent SKY для нестандартных клинических
+              ситуаций и анатомических ограничений.
             </p>
             <div class="task-solution">
-              <strong>SKY pro guide + CAD/CAM</strong>
-              <a href="#engineering" class="task-jump">Цифровой стек →</a>
+              <strong>BioHPP® · SKY pro guide</strong>
+              <a href="biohpp.html" class="task-jump">Подробнее →</a>
+            </div>
+          </article>
+
+          <article class="task-card accent-magenta">
+            <div class="task-photo-box">
+              <img src="assets/bredent_med/clinical-allon4.jpg" alt="Полная адентия SKY fast & fixed" loading="lazy" />
+            </div>
+            <span class="task-role">Тотальная реабилитация</span>
+            <h3>Полная адентия</h3>
+            <p>
+              Протоколы тотальной реабилитации на имплантатах bredent SKY — от немедленной нагрузки
+              до постоянной ортопедии при полной потере зубов.
+            </p>
+            <div class="task-solution">
+              <strong>SKY fast &amp; fixed · uni.cone</strong>
+              <a href="fast-and-fixed.html" class="task-jump">Подробнее →</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ==================== IMPLANT LINEUPS (STRICTLY CATALOG 2026) ==================== -->
-    <section class="block block-surface" id="lineups">
+    <!-- ==================== 4. FIVE IMPLANT LINES ==================== -->
+    <section class="block block-surface" id="systems">
       <div class="container">
         <div class="section-head">
-          <div class="section-kicker">Актуальный ассортимент РФ · Каталог АРКОМ 2026</div>
-          <h2>Пять специализированных линеек под любое состояние костной ткани</h2>
+          <div class="section-kicker">Портфель bredent SKY · Каталог АРКОМ 2026</div>
+          <h2>Пять линеек. Одна системная логика.</h2>
           <p>
-            Представлены <strong>только позиции, официально поставляемые АРКОМ в России</strong> согласно
-            каталогу 2026 года (стр.&nbsp;67). Выберите линейку, чтобы увидеть клиническое назначение,
-            преимущества для хирурга и ортопеда и точную таблицу диаметров, длин и артикулов REF.
+            copaSKY короткий, copaSKY длинный, blue/narrow SKY, classicSKY и whiteSKY закрывают
+            основные клинические задачи системы bredent SKY.
           </p>
         </div>
 
-        <div class="family-panorama">
-          <div class="family-panorama-copy">
-            <h3>Все линейки SKY в единой экосистеме</h3>
-            <p>
-              От ультракороткого <strong>copaSKY 5,2&nbsp;мм</strong> и узкого <strong>Ø&nbsp;3,0&nbsp;мм</strong>
-              до классических титановых <strong>narrowSKY / blueSKY / classicSKY</strong> и безметалловых
-              циркониевых <strong>whiteSKY Alveo Line &amp; Tissue Line</strong>.
-            </p>
-            <span class="platform-chip">Единый набор One for All · CleanImplant 2025–2027</span>
-          </div>
-          <div class="family-panorama-img js-zoomable" data-caption="Полная линейка имплантатов SKY в каталоге АРКОМ 2026 и сертификат CleanImplant 2025–2027">
-            <img
-              src="assets/images/sky-full-family-lineup.jpg"
-              alt="Сравнительная панорама всех 7 имплантатов системы bredent SKY из каталога АРКОМ 2026"
-            />
-          </div>
-        </div>
-
-        <!-- Tabs -->
-        <div class="line-tabs" role="tablist" aria-label="Линейки имплантатов bredent SKY">
-          <button type="button" class="line-tab active" data-tab="copasky" role="tab" aria-selected="true">
-            <span class="swatch" style="background:#8c1d6b;"></span>
-            copaSKY (5,2 мм · Ø3,0–6,0)
-          </button>
-          <button type="button" class="line-tab" data-tab="bluesky" role="tab" aria-selected="false">
-            <span class="swatch" style="background:#58789a;"></span>
-            blueSKY
-          </button>
-          <button type="button" class="line-tab" data-tab="classicsky" role="tab" aria-selected="false">
-            <span class="swatch" style="background:#3d5772;"></span>
-            classicSKY
-          </button>
-          <button type="button" class="line-tab" data-tab="narrowsky" role="tab" aria-selected="false">
-            <span class="swatch" style="background:#3b7294;"></span>
-            narrowSKY (Ø3,5 N)
-          </button>
-          <button type="button" class="line-tab" data-tab="whitesky-tab" role="tab" aria-selected="false">
-            <span class="swatch" style="background:#0f172a;"></span>
-            whiteSKY AL &amp; TL (Цирконий)
-          </button>
-        </div>
-
-        <!-- PANEL 1: copaSKY -->
-        <div class="line-panel active" id="panel-copasky" role="tabpanel">
-          <div class="line-panel-head theme-magenta">
-            <div>
-              <h3>copaSKY &amp; copaSKY ультракороткий (5,2 мм) &amp; copaSKY Ø 3,0 мм</h3>
-              <p>Концепция роста костной ткани (Bone Growth Concept) и единая параллельно-коническая платформа для ВСЕХ диаметров от 3,0 до 6,0 мм.</p>
+        <div class="five-lines-grid">
+          <a href="copasky.html" class="five-line-card">
+            <div class="five-line-top">
+              <img src="assets/bredent_med/copasky-ultrashort.png" alt="copaSKY короткий 5,2 мм" loading="lazy" />
             </div>
-            <button type="button" class="btn btn-cream btn-sm js-select-system" data-system="copaSKY (5,2 мм / Ø3,0–6,0)">
-              Запросить прайс на copaSKY
-            </button>
-          </div>
-
-          <div class="line-panel-body">
-            <div class="line-visual-stack">
-              <div class="line-photo-box dark js-zoomable" data-caption="copaSKY: узкий Ø3,0 мм, стандартный и ультракороткий 5,2 мм (Проспект 2026)">
-                <img src="assets/images/copasky-trio-dark.jpg" alt="Три версии имплантатов copaSKY: узкий, стандартный и ультракороткий 5,2 мм" />
-                <div class="line-photo-cap">Обратный конус + микроструктура OCS® для субкрестальной установки</div>
-              </div>
-              <div class="line-photo-box cover js-zoomable" data-caption="Рентген-контроль copaSKY через 4 года и 8 месяцев: костная ткань сформировалась на верхнем краю обратного конуса">
-                <img src="assets/images/copasky-xray-4y8m.jpg" alt="Рентгенологический контроль copaSKY через 4 года 8 месяцев" style="height:175px;" />
-                <div class="line-photo-cap">Наблюдение 4 года 8 мес.: стабильный рост кости над обратным конусом</div>
-              </div>
-            </div>
-
-            <div>
-              <div class="role-split">
-                <div class="role-mini">
-                  <h4>Выгода для хирурга</h4>
-                  <ul>
-                    <li><strong>5,2 мм</strong> — обход синуса и нерва без костной пластики.</li>
-                    <li><strong>Ø 3,0 мм</strong> — работа с узким гребнем ≤ 6 мм.</li>
-                    <li>Субкрестальная установка с костной стружкой на обратный конус.</li>
-                    <li>Двойная компрессионная резьба (у 5,2 мм — одиночная) + ключ Torx®.</li>
-                  </ul>
-                </div>
-                <div class="role-mini">
-                  <h4>Выгода для ортопеда</h4>
-                  <ul>
-                    <li><strong>Одна единая платформа (2,7 мм)</strong> на все диаметры 3,0–6,0 мм.</li>
-                    <li>Параллельно-коническое соединение <strong>23° без эффекта сварки</strong> — абатмент легко извлекается.</li>
-                    <li>Узкий профиль Tissue Line (GH 1,5 и 3 мм), абатменты <strong>BioHPP elegance</strong>, <strong>uni.cone 0°–35°</strong>, <strong>EXSO</strong>, CAD/CAM.</li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="sku-table-wrap">
-                <table class="sku-table" aria-label="Размеры и артикулы copaSKY по каталогу АРКОМ 2026">
-                  <thead>
-                    <tr>
-                      <th>Длина / Ø</th>
-                      <th>Ø 3,0</th>
-                      <th>Ø 3,5</th>
-                      <th>Ø 4,0</th>
-                      <th>Ø 4,5</th>
-                      <th>Ø 5,0</th>
-                      <th>Ø 6,0</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr class="sku-highlight">
-                      <td>5,2 мм (Ультракороткий)</td>
-                      <td>—</td>
-                      <td>—</td>
-                      <td><span class="sku-code">copa4005</span></td>
-                      <td><span class="sku-code">copa4505</span></td>
-                      <td><span class="sku-code">copa5005</span></td>
-                      <td><span class="sku-code">copa6005</span></td>
-                    </tr>
-                    <tr>
-                      <td>8 мм</td>
-                      <td class="sku-highlight"><span class="sku-code">copa3008</span></td>
-                      <td><span class="sku-code">copa3508</span></td>
-                      <td><span class="sku-code">copa4008</span></td>
-                      <td><span class="sku-code">copa4508</span></td>
-                      <td><span class="sku-code">copa5008</span></td>
-                      <td><span class="sku-code">copa6008</span></td>
-                    </tr>
-                    <tr>
-                      <td>10 мм</td>
-                      <td class="sku-highlight"><span class="sku-code">copa3010</span></td>
-                      <td><span class="sku-code">copa3510</span></td>
-                      <td><span class="sku-code">copa4010</span></td>
-                      <td><span class="sku-code">copa4510</span></td>
-                      <td><span class="sku-code">copa5010</span></td>
-                      <td>—</td>
-                    </tr>
-                    <tr>
-                      <td>12 мм</td>
-                      <td class="sku-highlight"><span class="sku-code">copa3012</span></td>
-                      <td><span class="sku-code">copa3512</span></td>
-                      <td><span class="sku-code">copa4012</span></td>
-                      <td><span class="sku-code">copa4512</span></td>
-                      <td><span class="sku-code">copa5012</span></td>
-                      <td>—</td>
-                    </tr>
-                    <tr>
-                      <td>14 мм</td>
-                      <td class="sku-highlight"><span class="sku-code">copa3014</span></td>
-                      <td><span class="sku-code">copa3514</span></td>
-                      <td><span class="sku-code">copa4014</span></td>
-                      <td><span class="sku-code">copa4514</span></td>
-                      <td>—</td>
-                      <td>—</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="line-cta-bar">
-                <span class="platform-chip">Все имплантаты поставляются с заглушкой · Титан Grade 4 KV</span>
-                <a href="#request" class="btn btn-magenta btn-sm js-select-system" data-system="copaSKY (5,2 мм / Ø3,0–6,0)">Подобрать стартовый комплект</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- PANEL 2: blueSKY -->
-        <div class="line-panel" id="panel-bluesky" role="tabpanel">
-          <div class="line-panel-head theme-steel">
-            <div>
-              <h3>blueSKY — флагман немедленной нагрузки и SKY fast &amp; fixed</h3>
-              <p>Самый популярный титановый имплантат bredent для установки на уровне кости с короткой многофункциональной шейкой и соединением Torx®.</p>
-            </div>
-            <button type="button" class="btn btn-cream btn-sm js-select-system" data-system="blueSKY + SKY fast & fixed">
-              Запросить прайс на blueSKY
-            </button>
-          </div>
-
-          <div class="line-panel-body">
-            <div class="line-visual-stack">
-              <div class="line-photo-box js-zoomable" data-caption="Имплантат blueSKY с короткой многофункциональной шейкой и поверхностью OCS®">
-                <img src="assets/images/implant-bluesky.png" alt="Имплантат bredent blueSKY" />
-                <div class="line-photo-cap">Установка на уровне кости · компенсирует небольшие неровности гребня</div>
-              </div>
-            </div>
-
-            <div>
-              <div class="role-split">
-                <div class="role-mini">
-                  <h4>Выгода для хирурга</h4>
-                  <ul>
-                    <li>Ключевой имплантат для протокола <strong>SKY fast &amp; fixed</strong>.</li>
-                    <li>Непревзойдённая первичная стабильность (подтверждено проф. Марковичем) в кости D1–D4.</li>
-                    <li>Длины до <strong>16 мм</strong> для наклонной установки в обход пазух.</li>
-                    <li>Соединение <strong>Torx®</strong> — высокий торк без заклинивания имплантовода.</li>
-                  </ul>
-                </div>
-                <div class="role-mini">
-                  <h4>Выгода для ортопеда</h4>
-                  <ul>
-                    <li><strong>Единая платформа RP (Ø 4,0 мм)</strong> для всех диаметров 3,5 / 4,0 / 4,5 / 5,5 мм.</li>
-                    <li>Соединение Tube-in-Tube 3,5 мм, <strong>12 положений</strong> углового абатмента.</li>
-                    <li>Полная совместимость с <strong>BioHPP® elegance</strong>, <strong>SKY uni.cone</strong>, <strong>fast &amp; fixed</strong> и CAD/CAM.</li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="sku-table-wrap">
-                <table class="sku-table" aria-label="Размеры и артикулы blueSKY по каталогу АРКОМ 2026">
-                  <thead>
-                    <tr>
-                      <th>Длина / Ø</th>
-                      <th>Ø 3,5</th>
-                      <th>Ø 4,0</th>
-                      <th>Ø 4,5</th>
-                      <th>Ø 5,5</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>8 мм</td>
-                      <td>—</td>
-                      <td><span class="sku-code">bSKY4008</span></td>
-                      <td><span class="sku-code">bSKY4508</span></td>
-                      <td><span class="sku-code">bSKY5508</span></td>
-                    </tr>
-                    <tr>
-                      <td>10 мм</td>
-                      <td><span class="sku-code">bSKY3510</span></td>
-                      <td><span class="sku-code">bSKY4010</span></td>
-                      <td><span class="sku-code">bSKY4510</span></td>
-                      <td><span class="sku-code">bSKY5510</span></td>
-                    </tr>
-                    <tr>
-                      <td>12 мм</td>
-                      <td><span class="sku-code">bSKY3512</span></td>
-                      <td><span class="sku-code">bSKY4012</span></td>
-                      <td><span class="sku-code">bSKY4512</span></td>
-                      <td><span class="sku-code">bSKY5512</span></td>
-                    </tr>
-                    <tr>
-                      <td>14 мм</td>
-                      <td><span class="sku-code">bSKY3514</span></td>
-                      <td><span class="sku-code">bSKY4014</span></td>
-                      <td><span class="sku-code">bSKY4514</span></td>
-                      <td>—</td>
-                    </tr>
-                    <tr>
-                      <td>16 мм</td>
-                      <td><span class="sku-code">bSKY3516</span></td>
-                      <td><span class="sku-code">bSKY4016</span></td>
-                      <td>—</td>
-                      <td>—</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="line-cta-bar">
-                <span class="platform-chip">Единая платформа RP (Ø 4,0 мм) · Соединение Torx®</span>
-                <a href="#request" class="btn btn-steel btn-sm js-select-system" data-system="blueSKY + SKY fast & fixed">Запросить комплектацию</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- PANEL 3: classicSKY -->
-        <div class="line-panel" id="panel-classicsky" role="tabpanel">
-          <div class="line-panel-head theme-slate">
-            <div>
-              <h3>classicSKY — трансгингивальная установка без редукции гребня</h3>
-              <p>Длинная многофункциональная шейка (OCS®) для предсказуемой работы при низком или неровном гребне в боковом отделе.</p>
-            </div>
-            <button type="button" class="btn btn-cream btn-sm js-select-system" data-system="classicSKY">
-              Запросить прайс на classicSKY
-            </button>
-          </div>
-
-          <div class="line-panel-body">
-            <div class="line-visual-stack">
-              <div class="line-photo-box js-zoomable" data-caption="Имплантат classicSKY с длинной многофункциональной шейкой для трансгингивального протокола">
-                <img src="assets/images/implant-classicsky.png" alt="Имплантат bredent classicSKY" />
-                <div class="line-photo-cap">Трансгингивальная установка без лишней редукции костного гребня</div>
-              </div>
-            </div>
-
-            <div>
-              <div class="role-split">
-                <div class="role-mini">
-                  <h4>Выгода для хирурга</h4>
-                  <ul>
-                    <li>Длинная полированная + микроканавочная шейка формирует плотную десневую манжету.</li>
-                    <li>Оптимален при наклонном/неровном гребне в дистальном отделе — сохраняет родную кость.</li>
-                    <li>Протокол в одном универсальном наборе <strong>One for All</strong>.</li>
-                  </ul>
-                </div>
-                <div class="role-mini">
-                  <h4>Выгода для ортопеда</h4>
-                  <ul>
-                    <li>Та же <strong>единая платформа RP (Ø 4,0 мм)</strong> и полная линейка ортопедии SKY, что у blueSKY.</li>
-                    <li>Комфортный выход платформы в зоне мягких тканей упрощает снятие слепка и гигиену.</li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="sku-table-wrap">
-                <table class="sku-table" aria-label="Размеры и артикулы classicSKY по каталогу АРКОМ 2026">
-                  <thead>
-                    <tr>
-                      <th>Длина / Ø</th>
-                      <th>Ø 3,5</th>
-                      <th>Ø 4,0</th>
-                      <th>Ø 4,5</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>8 мм</td>
-                      <td>—</td>
-                      <td><span class="sku-code">kSKY4008</span></td>
-                      <td><span class="sku-code">kSKY4508</span></td>
-                    </tr>
-                    <tr>
-                      <td>10 мм</td>
-                      <td><span class="sku-code">kSKY3510</span></td>
-                      <td><span class="sku-code">kSKY4010</span></td>
-                      <td><span class="sku-code">kSKY4510</span></td>
-                    </tr>
-                    <tr>
-                      <td>12 мм</td>
-                      <td><span class="sku-code">kSKY3512</span></td>
-                      <td><span class="sku-code">kSKY4012</span></td>
-                      <td><span class="sku-code">kSKY4512</span></td>
-                    </tr>
-                    <tr>
-                      <td>14 мм</td>
-                      <td><span class="sku-code">kSKY3514</span></td>
-                      <td><span class="sku-code">kSKY4014</span></td>
-                      <td><span class="sku-code">kSKY4514</span></td>
-                    </tr>
-                    <tr>
-                      <td>16 мм</td>
-                      <td><span class="sku-code">kSKY3516</span></td>
-                      <td><span class="sku-code">kSKY4016</span></td>
-                      <td>—</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="line-cta-bar">
-                <span class="platform-chip">Единая платформа RP (Ø 4,0 мм) · Соединение Torx®</span>
-                <a href="#request" class="btn btn-steel btn-sm js-select-system" data-system="classicSKY">Запросить комплектацию</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- PANEL 4: narrowSKY -->
-        <div class="line-panel" id="panel-narrowsky" role="tabpanel">
-          <div class="line-panel-head theme-narrow">
-            <div>
-              <h3>narrowSKY — узкая платформа NP для ограниченных промежутков</h3>
-              <p>Короткая многофункциональная шейка и диаметр Ø 3,5 N с длинами от 8 до 16 мм для узкого гребня и латеральных резцов.</p>
-            </div>
-            <button type="button" class="btn btn-cream btn-sm js-select-system" data-system="narrowSKY">
-              Запросить прайс на narrowSKY
-            </button>
-          </div>
-
-          <div class="line-panel-body">
-            <div class="line-visual-stack">
-              <div class="line-photo-box js-zoomable" data-caption="Имплантат narrowSKY (Ø 3,5 N) с узкой платформой NP">
-                <img src="assets/images/implant-narrowsky.png" alt="Имплантат bredent narrowSKY" />
-                <div class="line-photo-cap">Узкая платформа NP (Ø 3,5 мм) · титан Grade 4 KV (810–860 МПа)</div>
-              </div>
-            </div>
-
-            <div>
-              <div class="role-split">
-                <div class="role-mini">
-                  <h4>Выгода для хирурга</h4>
-                  <ul>
-                    <li>Надёжное решение в узких дефектах и при ограниченном объёме кости на уровне гребня.</li>
-                    <li>Полный диапазон длин от <strong>8 до 16 мм</strong> (включая наклонную установку).</li>
-                    <li>Прочность холоднотянутого титана Grade 4 KV гарантирует устойчивость при узком теле.</li>
-                  </ul>
-                </div>
-                <div class="role-mini">
-                  <h4>Выгода для ортопеда</h4>
-                  <ul>
-                    <li>Специальная узкая платформа <strong>NP (Ø 3,5 мм)</strong> оставляет максимум места для сосочков и мягких тканей.</li>
-                    <li>Проверенное соединение Torx® Tube-in-Tube и совместимость с BioHPP® elegance.</li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="sku-table-wrap">
-                <table class="sku-table" aria-label="Размеры и артикулы narrowSKY по каталогу АРКОМ 2026">
-                  <thead>
-                    <tr>
-                      <th>Диаметр / Длина</th>
-                      <th>8 мм</th>
-                      <th>10 мм</th>
-                      <th>12 мм</th>
-                      <th>14 мм</th>
-                      <th>16 мм</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Ø 3,5 N (Платформа NP)</td>
-                      <td><span class="sku-code">nSKY3508</span></td>
-                      <td><span class="sku-code">nSKY3510</span></td>
-                      <td><span class="sku-code">nSKY3512</span></td>
-                      <td><span class="sku-code">nSKY3514</span></td>
-                      <td><span class="sku-code">nSKY3516</span></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="line-cta-bar">
-                <span class="platform-chip">Узкая платформа NP (Ø 3,5 мм) · Соединение Torx®</span>
-                <a href="#request" class="btn btn-steel btn-sm js-select-system" data-system="narrowSKY">Запросить комплектацию</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- PANEL 5: whiteSKY -->
-        <div class="line-panel" id="panel-whitesky-tab" role="tabpanel">
-          <div class="line-panel-head theme-zirconia">
-            <div>
-              <h3>whiteSKY 2-го поколения: Tissue Line &amp; Alveo Line</h3>
-              <p>Монолитные одноэтапные циркониевые имплантаты (ZrO₂ ГИП) — единственный циркониевый имплантат с опубликованными 10-летними результатами (&gt;95%).</p>
-            </div>
-            <button type="button" class="btn btn-cream btn-sm js-select-system" data-system="whiteSKY (Цирконий AL / TL)">
-              Запросить прайс на whiteSKY
-            </button>
-          </div>
-
-          <div class="line-panel-body">
-            <div class="line-visual-stack">
-              <div class="line-photo-box dark js-zoomable" data-caption="whiteSKY Tissue Line и Alveo Line — циркониевые имплантаты 2-го поколения">
-                <img src="assets/images/whitesky-pair-dark.jpg" alt="Циркониевые имплантаты whiteSKY Tissue Line и Alveo Line" />
-                <div class="line-photo-cap">Прочность на излом 2000 Н · 0% тория и урана · 0 переломов</div>
-              </div>
-            </div>
-
-            <div>
-              <div class="role-split">
-                <div class="role-mini">
-                  <h4>Tissue Line vs Alveo Line</h4>
-                  <ul>
-                    <li><strong>Tissue Line (TL):</strong> вогнутое тонкое плечо — пространство для эстетического формирования мягких тканей.</li>
-                    <li><strong>Alveo Line (AL):</strong> объёмное плечо (платформы Ø 5 и Ø 6 мм) — заполняет лунку сразу после удаления зуба.</li>
-                  </ul>
-                </div>
-                <div class="role-mini">
-                  <h4>Аналоговый и цифровой протокол</h4>
-                  <ul>
-                    <li>Ангуляция абатмента с двух сторон до 15°, паз «цементный замок», 4-гранная антиротация.</li>
-                    <li><strong>Интраоральное сканирование напрямую с имплантата</strong> + CAD/CAM или классический слепок.</li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="sku-table-wrap">
-                <table class="sku-table" aria-label="Размеры и артикулы whiteSKY по каталогу АРКОМ 2026">
-                  <thead>
-                    <tr>
-                      <th>Линейка / Ø</th>
-                      <th>8 мм</th>
-                      <th>10 мм</th>
-                      <th>12 мм</th>
-                      <th>14 мм</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Tissue Line · Ø 3,5</td>
-                      <td><span class="sku-code">wSKYT3508</span></td>
-                      <td><span class="sku-code">wSKYT3510</span></td>
-                      <td><span class="sku-code">wSKYT3512</span></td>
-                      <td><span class="sku-code">wSKYT3514</span></td>
-                    </tr>
-                    <tr>
-                      <td>Tissue Line · Ø 4,0</td>
-                      <td><span class="sku-code">wSKYT4008</span></td>
-                      <td><span class="sku-code">wSKYT4010</span></td>
-                      <td><span class="sku-code">wSKYT4012</span></td>
-                      <td><span class="sku-code">wSKYT4014</span></td>
-                    </tr>
-                    <tr>
-                      <td>Tissue Line · Ø 4,5</td>
-                      <td><span class="sku-code">wSKYT4508</span></td>
-                      <td><span class="sku-code">wSKYT4510</span></td>
-                      <td><span class="sku-code">wSKYT4512</span></td>
-                      <td><span class="sku-code">wSKYT4514</span></td>
-                    </tr>
-                    <tr>
-                      <td>Alveo Line · Ø 3,5 (пл. Ø5)</td>
-                      <td><span class="sku-code">wSKYA3508</span></td>
-                      <td><span class="sku-code">wSKYA3510</span></td>
-                      <td><span class="sku-code">wSKYA3512</span></td>
-                      <td><span class="sku-code">wSKYA3514</span></td>
-                    </tr>
-                    <tr>
-                      <td>Alveo Line · Ø 4,0 (пл. Ø5)</td>
-                      <td><span class="sku-code">wSKYA4008</span></td>
-                      <td><span class="sku-code">wSKYA4010</span></td>
-                      <td><span class="sku-code">wSKYA4012</span></td>
-                      <td><span class="sku-code">wSKYA4014</span></td>
-                    </tr>
-                    <tr>
-                      <td>Alveo Line · Ø 4,5 (пл. Ø6)</td>
-                      <td><span class="sku-code">wSKYA4508</span></td>
-                      <td><span class="sku-code">wSKYA4510</span></td>
-                      <td><span class="sku-code">wSKYA4512</span></td>
-                      <td><span class="sku-code">wSKYA4514</span></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="line-cta-bar">
-                <span class="platform-chip">100% без металла · Клинические наблюдения до 16 лет</span>
-                <a href="#request" class="btn btn-arkom btn-sm js-select-system" data-system="whiteSKY (Цирконий AL / TL)">Запросить протокол whiteSKY</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== ENGINEERING & SURGICAL PRECISION ==================== -->
-    <section class="block" id="engineering">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">Инженерная и биологическая база</div>
-          <h2>Почему опытные хирурги переводят практику на SKY Implant System</h2>
-          <p>
-            Четыре фундаментальных отличия немецкой инженерии bredent medical, которые напрямую влияют
-            на первичную стабильность, долговечность кости и экономику хирургического приёма.
-          </p>
-        </div>
-
-        <div class="eng-grid">
-          <!-- Pillar 1: Titanium Grade 4 KV -->
-          <article class="eng-card">
-            <div class="eng-card-head">
-              <span class="eng-tag">Материаловедение</span>
-              <strong style="color:var(--magenta); font-size:14px;">&gt; 98,9% чистого Ti</strong>
-            </div>
-            <h3>Чистый титан Grade 4 KV: прочность Grade 5 без алюминия и ванадия</h3>
-            <p>
-              Все титановые имплантаты и абатменты bredent производятся из холоднотянутого титана
-              <strong>Grade 4 KV</strong> (предел прочности <strong>810–860&nbsp;МПа</strong>).
-              Вы получаете механическую прочность на уровне сплава Grade&nbsp;5 (Ti6Al4V), полностью
-              исключая примеси алюминия (до 6,75%) и ванадия (до 4,5%).
-            </p>
-            <div class="bar-chart" aria-label="Сравнение минимального предела прочности титана (МПа)">
-              <div class="bar-row">
-                <span>Титан Grade 3</span>
-                <div class="bar-track"><div class="bar-fill" style="width:50%;"></div></div>
-                <span class="bar-val">450 МПа</span>
-              </div>
-              <div class="bar-row">
-                <span>Титан Grade 4 (обычн.)</span>
-                <div class="bar-track"><div class="bar-fill" style="width:61%;"></div></div>
-                <span class="bar-val">550 МПа</span>
-              </div>
-              <div class="bar-row">
-                <span><strong>bredent Grade 4 KV</strong></span>
-                <div class="bar-track"><div class="bar-fill bredent" style="width:94%;"></div></div>
-                <span class="bar-val" style="color:var(--magenta);">810–860 МПа</span>
-              </div>
-              <div class="bar-row">
-                <span>Сплав Grade 5 (с Al/V)</span>
-                <div class="bar-track"><div class="bar-fill" style="width:99%;"></div></div>
-                <span class="bar-val">895 МПа</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Pillar 2: OCS Surface & CleanImplant -->
-          <article class="eng-card">
-            <div class="eng-card-head">
-              <span class="eng-tag">Биология тканей</span>
-              <strong style="color:var(--bio-green); font-size:14px;">CleanImplant 2025–2027</strong>
-            </div>
-            <h3>Поверхность osseo-connect-surface (OCS)® — три зоны интеграции</h3>
-            <p>
-              Многофункциональная шейка и поверхность OCS® спроектированы так, чтобы повторять
-              естественную биологию пародонта и формировать плотную защитную десневую манжету.
-              Чистота поверхности подтверждена независимой сертификацией <strong>CleanImplant 2025–2027</strong>.
-            </p>
-            <div class="ocs-zones">
-              <div class="ocs-zone">
-                <strong>Ra ~ 0,07 мкм</strong>
-                <span>Механическая обработка — зона прикрепления эпителия</span>
-              </div>
-              <div class="ocs-zone">
-                <strong>Ra ~ 0,36 мкм</strong>
-                <span>Микроканавки / травление — интеграция соединительной ткани</span>
-              </div>
-              <div class="ocs-zone">
-                <strong>Ra ~ 2,2 мкм</strong>
-                <span>Лазер + кислотное травление — ускоренная остеоинтеграция</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Pillar 3: Torx & Conical 23 + Single Platform -->
-          <article class="eng-card">
-            <div class="eng-card-head">
-              <span class="eng-tag">Биомеханика и склад</span>
-              <strong style="color:var(--steel-dark); font-size:14px;">Единая платформа</strong>
-            </div>
-            <h3>Соединение Torx® и конус 23° без эффекта сварки</h3>
-            <p>
-              В отличие от классического шестигранника, <strong>Torx®</strong> передаёт усилие через
-              6 широких поверхностей — имплантовод не заклинивает даже при высоком торке немедленной
-              нагрузки. А в <strong>copaSKY</strong> параллельно-коническое соединение 23° исключает
-              эффект «холодной сварки» и позволяет использовать <strong>одну протетическую платформу</strong>
-              на все диаметры от 3,0 до 6,0&nbsp;мм.
-            </p>
-            <div class="ocs-zones">
-              <div class="ocs-zone">
-                <strong>+50% BIC</strong>
-                <span>немедленная нагрузка усиливает остеоинтеграцию (научно доказано)</span>
-              </div>
-              <div class="ocs-zone">
-                <strong>D1 vs D2–D4</strong>
-                <span>два типа финишных свёрл под плотность кости пациента</span>
-              </div>
-              <div class="ocs-zone">
-                <strong>0 ошибок</strong>
-                <span>единая платформа сокращает склад и упрощает работу ортопеда</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Pillar 4: One for All + SKY pro guide -->
-          <article class="eng-card">
-            <div class="eng-card-head">
-              <span class="eng-tag">Хирургическая логистика</span>
-              <strong style="color:var(--obsidian); font-size:14px;">1 набор · 1 втулка</strong>
-            </div>
-            <h3>Лоток One for All и 3D-навигация SKY pro guide</h3>
-            <p>
-              С универсальным лотком <strong>One for All</strong> вы можете прямо во время операции
-              сменить линейку имплантата (например, перейти на ультракороткий 5,2&nbsp;мм), если
-              ситуация в кости отличается от КТ. А для навигационной хирургии <strong>SKY pro guide</strong>
-              использует <strong>одну направляющую втулку для всех инструментов</strong> (Ø&nbsp;3,5–4,5&nbsp;мм).
-            </p>
-            <div class="eng-photo-pair">
-              <figure class="js-zoomable" data-caption="Аналоговый лоток One for All и навигационный лоток SKY pro guide (Каталог АРКОМ 2026)">
-                <img src="assets/images/sky-trays-pair.jpg" alt="Хирургические лотки bredent One for All и SKY pro guide" />
-                <figcaption>One for All &amp; SKY pro guide (RKI)</figcaption>
-              </figure>
-              <figure class="js-zoomable" data-caption="Навигационные свёрла SKY pro guide с ограничителем глубины и одной втулкой">
-                <img src="assets/images/sky-pro-guide-drills.jpg" alt="Прецизионные свёрла навигационного набора SKY pro guide" />
-                <figcaption>SKY pro guide · 1 втулка на всё</figcaption>
-              </figure>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== UNIQUE PROSTHETICS (BIOHPP + FAST & FIXED) ==================== -->
-    <section class="block block-surface" id="prosthetics">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">Уникальная ортопедия bredent medical</div>
-          <h2>Протетика, которая защищает имплантат и экономит часы работы ортопеда</h2>
-          <p>
-            Главная причина осложнений в имплантологии — жёсткая перегрузка кости, микрощели и
-            многократная замена компонентов. Ортопедия bredent решает эти проблемы системно.
-          </p>
-        </div>
-
-        <!-- Feature A: BioHPP elegance -->
-        <div class="prosth-feature biohpp">
-          <div>
-            <span class="prosth-badge green">Физиологичная ортопедия · Одноэтапная терапия</span>
-            <h3>Гибридные абатменты BioHPP® elegance — «Лучше может создать только сама природа»</h3>
-            <p>
-              Высокотехнологичный полимер PEEK с керамическим наполнителем (частицы 0,3–0,5&nbsp;мкм)
-              обладает <strong>эластичностью человеческой кости</strong>. В то время как титан и
-              цирконий в 10–20 раз жёстче кости, <strong>BioHPP®</strong> амортизирует пиковые
-              жевательные нагрузки (свойство <strong>Off-Peak</strong>), не имеет цементного зазора
-              с титановой основой и допускает стерилизацию.
-            </p>
-
-            <div class="metric-trio">
-              <div class="metric-box green">
-                <strong>в 3 раза</strong>
-                <span>меньше потеря кости при отказе от 2 замен компонентов (UCAM)</span>
-              </div>
-              <div class="metric-box green">
-                <strong>в 5–6 раз</strong>
-                <span>ниже индекс кровоточивости десны при «1 абатмент навсегда»</span>
-              </div>
-              <div class="metric-box green">
-                <strong>Ra 0,018 мкм</strong>
-                <span>гладкость поверхности (Университет Йены) — идеальное прилегание десны</span>
-              </div>
-            </div>
-
-            <div class="compat-strip">
-              <strong>Доступны готовые (S/M/L, 0° и 15°), индивидуальные (for2press) и CAD/CAM-заготовки.</strong>
-              Важно для ортопедов и лабораторий: титановые основы <strong>BioHPP® elegance</strong>
-              поставляются АРКОМ не только для систем <strong>SKY</strong>, но и для
-              <strong>Straumann®, Nobel Biocare®, Astra Tech®, Camlog®, BioHorizons®, Zimmer® и 3i®</strong>.
-            </div>
-          </div>
-
-          <div class="prosth-gallery">
-            <figure class="prosth-img-card js-zoomable" data-caption="Гибридный абатмент BioHPP elegance: беззазорное сплошное соединение полимера с титановой основой">
-              <img src="assets/images/biohpp-elegance-cutaway.jpg" alt="Разрез гибридного абатмента BioHPP elegance на титановой основе" />
-              <figcaption>Беззазорное соединение без цементной щели · защита от микробов</figcaption>
-            </figure>
-            <figure class="prosth-img-card cover js-zoomable" data-caption="Сравнение мягких тканей: прилегание десны к BioHPP (слева) и титану (справа)">
-              <img src="assets/images/biohpp-gingiva-comparison.jpg" alt="Клиническое сравнение заживления десны вокруг BioHPP и титана" style="height:148px;" />
-              <figcaption>Клиническое сравнение: прикрепление десны к BioHPP® vs титан</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- Feature B: SKY fast & fixed + uni.cone -->
-        <div class="prosth-feature fastfixed" id="fastfixed">
-          <div>
-            <span class="prosth-badge steel">Полнодуговая реабилитация · 20 лет клинического опыта</span>
-            <h3>SKY fast &amp; fixed и абатменты SKY uni.cone (0°–50°) с трансверзальной фиксацией</h3>
-            <p>
-              Стандартизированный протокол несъёмного протезирования полной дуги за 1 день на 4–6
-              имплантатах без костной пластики. Технология <strong>100% Form-Fit</strong> передаёт
-              боковые силы от моста прямо на абатмент (разгружая окклюзионный винт), а узкие угловые
-              абатменты <strong>SKY uni.cone (0°, 17,5°, 25°, 30°, 35°)</strong> выводят шахту винта
-              в нёбную зону без ослабления конструкции.
-            </p>
-
-            <div class="metric-trio">
-              <div class="metric-box steel">
-                <strong>100 000+</strong>
-                <span>пациентов по всему миру с 2007 года, 20 лет стабильности</span>
-              </div>
-              <div class="metric-box steel">
-                <strong>0 случаев</strong>
-                <span>расшатывания трансверзального бокового винта за 10 лет</span>
-              </div>
-              <div class="metric-box steel">
-                <strong>4,0 мм</strong>
-                <span>минимальная высота протеза (против 6,2 мм у классики)</span>
-              </div>
-            </div>
-
-            <div class="role-split" style="margin-bottom:0;">
-              <div class="role-mini">
-                <h4>Трансверзальный винт</h4>
-                <ul>
-                  <li>3-точечное крепление моста на абатменте.</li>
-                  <li>Винт всегда остаётся в протезе, фиксация в 1 оборот.</li>
-                </ul>
-              </div>
-              <div class="role-mini">
-                <h4>100% Form-Fit</h4>
-                <ul>
-                  <li>Плавный поддесневой профиль без острых фасок и налёта.</li>
-                  <li>Снижение риска раскручивания и перелома винтов.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <div class="prosth-gallery">
-            <figure class="prosth-img-card cover js-zoomable" data-caption="Концепция SKY fast & fixed: окклюзионная и трансверзальная винтовая фиксация на наклонных имплантатах">
-              <img src="assets/images/sky-fast-fixed-3d.jpg" alt="3D-схема протокола SKY fast & fixed с окклюзионной и боковой фиксацией" style="height:230px;" />
-              <figcaption>SKY fast &amp; fixed · оптимальное использование имеющейся кости</figcaption>
-            </figure>
-            <figure class="prosth-img-card js-zoomable" data-caption="Уникальная боковая трансверзальная фиксация SKY uni.cone: высота всего 4,0 мм против 6,2 мм">
-              <img src="assets/images/sky-unicone-transversal.jpg" alt="Сравнение высоты протеза при трансверзальной фиксации SKY uni.cone" style="height:235px;" />
-              <figcaption>Боковая трансверзальная фиксация · высота 4,0 мм для боковых отделов</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- Extra prosthetic components strictly from 2026 catalog -->
-        <div class="extra-prosth-grid">
-          <div class="extra-prosth-card">
-            <h4>Открытый CAD/CAM и CEREC®</h4>
-            <p>
-              Титановые основания <strong>uni.fit</strong>, <strong>ti-base flex</strong> (для одиночных
-              коронок и мостов), <strong>CEREC® S/L</strong>, 3D-аналоги для печатных моделей и готовые
-              библиотеки для <strong>exoCAD, 3Shape, DentalWings, B4D, Real GUIDE и Авантис</strong>.
-            </p>
-          </div>
-          <div class="extra-prosth-card">
-            <h4>Многофункциональные абатменты EXSO</h4>
-            <p>
-              Простое и экономичное цементируемое протезирование в один этап: оттискной абатмент
-              совпадает с окончательным, компенсация наклона имплантатов <strong>до 35°</strong>
-              на уровне имплантата.
-            </p>
-          </div>
-          <div class="extra-prosth-card">
-            <h4>Условно-съёмные решения TiSi.snap</h4>
-            <p>
-              Абатменты <strong>TiSi.snap</strong> с эластичным силиконовым покрытием
-              <strong>retention.sil</strong> (а также совместимость с <strong>Locator®</strong>) —
-              комфортное жевание и защита дистальных отделов кости от перегрузки.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== WHITESKY ZIRCONIA SHOWCASE ==================== -->
-    <section class="block block-obsidian" id="whitesky">
-      <div class="container whitesky-layout">
-        <div class="whitesky-media">
-          <figure class="whitesky-main-img js-zoomable" data-caption="Циркониевые имплантаты whiteSKY 2-го поколения: Tissue Line и Alveo Line">
-            <img src="assets/images/whitesky-pair-dark.jpg" alt="Белые циркониевые имплантаты whiteSKY Tissue Line и Alveo Line на чёрном фоне" />
-          </figure>
-          <figure class="whitesky-case-img js-zoomable" data-caption="Клинический и рентгенологический контроль циркониевых имплантатов whiteSKY спустя 16 лет">
-            <img src="assets/images/whitesky-16y-case.jpg" alt="Клинический результат и рентген имплантатов whiteSKY через 16 лет" />
-            <figcaption>Клиническая эстетика и стабильный уровень кости whiteSKY через 16 лет</figcaption>
-          </figure>
-        </div>
-
-        <div>
-          <div class="section-head" style="margin-bottom:18px;">
-            <div class="section-kicker">Безметалловая имплантология премиум-класса</div>
-            <h2>whiteSKY 2-го поколения — цирконий с 16-летней клинической историей</h2>
-            <p>
-              Изготовлены методом горячего изостатического прессования (ГИП) из тетрагонального
-              диоксида циркония, стабилизированного иттрием. Отсутствие микрощели, естественный белый
-              цвет и выдающаяся мукоинтеграция для пациентов с высокими эстетическими требованиями.
-            </p>
-          </div>
-
-          <div class="zirconia-lines">
-            <div class="z-card">
-              <strong>whiteSKY Alveo Line</strong>
-              <p>Объёмное плечо (платформа Ø&nbsp;5 / Ø&nbsp;6&nbsp;мм) мгновенно заполняет лунку экстракции сразу после удаления зуба.</p>
-            </div>
-            <div class="z-card">
-              <strong>whiteSKY Tissue Line</strong>
-              <p>Вогнутое тонкое плечо создаёт максимальное пространство для формирования толстой эстетичной десны.</p>
-            </div>
-          </div>
-
-          <div class="z-facts">
-            <div class="z-fact">
-              <strong>2 000 Н</strong>
-              <span>прочность на излом — втрое выше титана, 0 задокументированных переломов</span>
-            </div>
-            <div class="z-fact">
-              <strong>&gt; 95% за 10 лет</strong>
-              <span>единственный циркониевый имплантат с опубликованным 10-летним контролем</span>
-            </div>
-            <div class="z-fact">
-              <strong>0% тория и урана</strong>
-              <span>подтверждённая радиохимическая чистота циркония bredent</span>
-            </div>
-            <div class="z-fact">
-              <strong>Цифра + Аналог</strong>
-              <span>интраоральное сканирование напрямую с имплантата + «цементный замок»</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== CLINICAL EVIDENCE & PDF PROTOCOLS ==================== -->
-    <section class="block" id="protocols">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">Мнения практиков и библиотека 2026</div>
-          <h2>Подтверждено исследованиями и опытом ведущих клиницистов</h2>
-          <p>
-            Цитаты из официальных клинических проспектов bredent medical и полный комплект
-            русскоязычной документации АРКОМ 2026 для хирургов, ортопедов и зубных техников.
-          </p>
-        </div>
-
-        <div class="experts-grid">
-          <article class="expert-card">
-            <p class="expert-quote">
-              «Короткие и ультракороткие имплантаты copaSKY стали альтернативой обширным аугментациям.
-              Особенно в copaSKY меня подкупает непревзойдённая первичная стабильность и удобство
-              протоколов немедленного протезирования с BioHPP® SKY elegance».
-            </p>
-            <div class="expert-author">
-              <img src="assets/images/dr-michael-weiss.jpg" alt="Д-р Михаэль Вайс — лектор конференций Dental Academy и АРКОМ" />
-              <div>
-                <strong>Д-р Михаэль Вайс (Michael Weiss)</strong>
-                <span>Opus-DC, Ульм, Германия · спикер Dental Academy</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="expert-card">
-            <p class="expert-quote">
-              «Стабильность костной ткани вокруг имплантата copaSKY просто феноменальна — наши
-              клинические наблюдения свыше 56 месяцев подтверждают сохранность кортикальной кости
-              благодаря обратному конусу и концепции Bone Growth Concept».
-            </p>
-            <div class="expert-author">
-              <div class="expert-initials">ZK</div>
-              <div>
-                <strong>Д-р Зафер Казак (Zafer Kazak)</strong>
-                <span>Стамбул, Турция · проспект copaSKY 2026</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="expert-card">
-            <p class="expert-quote">
-              «10-летний клинический и радиографический контроль цельных циркониевых имплантатов
-              whiteSKY подтверждает стабильный уровень кости, низкую адгезию бляшки, отсутствие
-              микрощелей и высокую выживаемость без переломов».
-            </p>
-            <div class="expert-author">
-              <div class="expert-initials">AB</div>
-              <div>
-                <strong>Проф. д-р Андреа Боргоново</strong>
-                <span>Милан, Италия · 10-летнее исследование whiteSKY</span>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <!-- 7 Official PDFs from ARKOM 2026 package -->
-        <div class="pdf-library-box">
-          <div class="pdf-library-head">
-            <div>
-              <h3>Библиотека официальных протоколов и каталогов АРКОМ 2026 (7 PDF)</h3>
-              <p style="font-size:14px; color:var(--text-muted); margin-top:4px;">
-                Вышлем полный комплект технической документации, таблиц артикулов и CAD-библиотек в Telegram или на email клиники.
+            <div class="five-line-body">
+              <h3>copaSKY короткий</h3>
+              <p>
+                Коническое соединение, субкрестальное позиционирование и длина 5,2 мм для работы в
+                сложных клинических условиях.
               </p>
+              <span class="five-line-more">Страница copaSKY →</span>
             </div>
-            <a href="#request" class="btn btn-arkom btn-sm js-select-system" data-system="Полный пакет 7 PDF-протоколов АРКОМ 2026">
-              Получить весь пакет PDF
-            </a>
-          </div>
+          </a>
 
-          <div class="pdf-grid">
-            <div class="pdf-card">
-              <span class="pdf-badge">PDF · 27 стр.</span>
-              <strong>Каталог АРКОМ bredent 2026</strong>
-              <span>Все линейки, философия SKY, таблицы диаметров и артикулов REF (стр. 45–71)</span>
+          <a href="copasky.html#sizes" class="five-line-card">
+            <div class="five-line-top">
+              <img src="assets/bredent_med/copasky.png" alt="copaSKY длинный и узкий Ø 3,0 мм" loading="lazy" />
             </div>
-            <div class="pdf-card">
-              <span class="pdf-badge">PDF · 48 стр.</span>
-              <strong>Хирургический протокол 2026</strong>
-              <span>Лоток One for All, свёрла D1 vs D2–D4, глубины сверления и протокол установки</span>
+            <div class="five-line-body">
+              <h3>copaSKY длинный</h3>
+              <p>
+                Длины 8–14 мм, включая узкий диаметр Ø 3,0 мм для узкого гребня, обратный конус и
+                единая платформа 23° — в единой логике системы SKY.
+              </p>
+              <span class="five-line-more">Размеры и REF →</span>
             </div>
-            <div class="pdf-card">
-              <span class="pdf-badge">PDF · 24 стр.</span>
-              <strong>Проспект copaSKY 2026</strong>
-              <span>Ультракороткий 5,2 мм, узкий Ø3,0 мм, Bone Growth Concept, CAD/CAM и EXSO</span>
+          </a>
+
+          <a href="sky-titanium.html" class="five-line-card">
+            <div class="five-line-top">
+              <img src="assets/bredent_med/bluesky-implants.png" alt="blue/narrow SKY" loading="lazy" />
             </div>
-            <div class="pdf-card">
-              <span class="pdf-badge">PDF · 16 стр.</span>
-              <strong>Проспект whiteSKY AL &amp; TL</strong>
-              <span>Циркониевые имплантаты 2-го поколения, 10-летние данные, клинические кейсы</span>
+            <div class="five-line-body">
+              <h3>blue/narrow SKY</h3>
+              <p>
+                Короткая многофункциональная шейка для размещения на уровне кости и компенсации
+                небольших неровностей гребня.
+              </p>
+              <span class="five-line-more">Титановые линейки →</span>
             </div>
-            <div class="pdf-card">
-              <span class="pdf-badge">PDF · 16 стр.</span>
-              <strong>Гибридные абатменты BioHPP®</strong>
-              <span>Свойство Off-Peak, клинические случаи, таблицы цементирования и совместимости</span>
+          </a>
+
+          <a href="sky-titanium.html#titanium-tables" class="five-line-card">
+            <div class="five-line-top">
+              <img src="assets/bredent_med/classicsky.png" alt="classicSKY" loading="lazy" />
             </div>
-            <div class="pdf-card">
-              <span class="pdf-badge">PDF · 62 стр. + 4 стр.</span>
-              <strong>SKY fast &amp; fixed + SKY pro guide</strong>
-              <span>Полное руководство по тотальной реабилитации за 1 день и 3D-навигации</span>
+            <div class="five-line-body">
+              <h3>classicSKY</h3>
+              <p>
+                Длинная многофункциональная шейка для трансгингивальной установки — в том числе при
+                низком или неровном гребне.
+              </p>
+              <span class="five-line-more">Таблица REF 2026 →</span>
             </div>
-          </div>
+          </a>
+
+          <a href="whitesky.html" class="five-line-card">
+            <div class="five-line-top">
+              <img src="assets/bredent_med/whitesky.png" alt="whiteSKY Tissue Line и Alveo Line" loading="lazy" />
+            </div>
+            <div class="five-line-body">
+              <h3>whiteSKY</h3>
+              <p>
+                Монолитные циркониевые имплантаты Tissue Line и Alveo Line для эстетически
+                требовательных показаний.
+              </p>
+              <span class="five-line-more">Страница whiteSKY →</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ==================== ARKOM × DENTAL ACADEMY BRIDGE ==================== -->
-    <section class="block block-arkom" id="arkom">
+    <!-- ==================== 5. SPECIALIST RECOMMENDATIONS (SKY CLUB) ==================== -->
+    <section class="block" id="specialists">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">SKY CLUB · Практикующие врачи в России</div>
+          <h2>Рекомендации специалистов</h2>
+        </div>
+
+        <div class="specialists-grid">
+          <article class="spec-card">
+            <div class="spec-head">
+              <img class="spec-avatar" src="assets/bredent_med/doc-kalinin.png" alt="Юрий Сергеевич Калинин" loading="lazy" />
+              <div>
+                <h3>Юрий Сергеевич Калинин</h3>
+                <div class="spec-clinic">Эстетическая и функциональная стоматология бизнес-класса «KALININ DENTISTRY», г. Москва</div>
+              </div>
+            </div>
+            <p class="spec-quote">
+              За свою практику я использовал более 15 систем имплантатов, как бюджетные, так и дорогие. Но вот последний год я использую систему SKY от bredent medical и очень доволен.<span class="q-gap"> </span>Удобные и качественные свёрла, упрощают работу и создают дополнительные условия для первичной стабильности, которая достигается в 93% случаев (т.е. можно поставить сразу коронку). Десна очень любит материалы bredent (BioHPP).<span class="q-gap"> </span>Имплантаты SKY – это имплантаты «спасения». Можно использовать даже при малом количестве кости, чтобы избежать костную пластику. Для начинающих стоматологов есть ограничители глубины в стандартном наборе, что позволит им не бояться в начале своей карьеры.<span class="q-gap"> </span>Так что имплантаты SKY от bredent medical отличный выбор для любого стоматолога и пациента.
+            </p>
+            <button type="button" class="spec-toggle">Прочитать отзыв</button>
+          </article>
+
+          <article class="spec-card">
+            <div class="spec-head">
+              <img class="spec-avatar" src="assets/bredent_med/doc-shabalin.png" alt="Эдуард Анатольевич Шабалин" loading="lazy" />
+              <div>
+                <h3>Эдуард Анатольевич Шабалин</h3>
+                <div class="spec-clinic">«ЭDEM стоматологические решения», г. Новосибирск</div>
+              </div>
+            </div>
+            <p class="spec-quote">
+              Имплантаты этой системы — оптимальное решение для эффективной имплантации: надежное, удобное в работе и по-немецки качественное. Для нас это гарантия высокого уровня наших услуг и хорошей репутации клиники.<span class="q-gap"> </span>Мы предлагаем систему SKY в случаях, когда клиенту принципиально важно установить качественный имплант и сделать это как можно быстрее — ведь система позволяет осуществлять немедленную нагрузку. Это оптимальное решение для подобных случаев.
+            </p>
+            <button type="button" class="spec-toggle">Прочитать отзыв</button>
+          </article>
+
+          <article class="spec-card">
+            <div class="spec-head">
+              <img class="spec-avatar" src="assets/bredent_med/doc-khutsaev.png" alt="Чивимагомед Надиршахович Хуцаев" loading="lazy" />
+              <div>
+                <h3>Чивимагомед Надиршахович Хуцаев</h3>
+                <div class="spec-clinic">Стоматологическая поликлиника «Эстедент», г. Махачкала</div>
+              </div>
+            </div>
+            <p class="spec-quote">
+              Выбор той или иной имплантологической системы во многом определяется ассортиментом ортопедических комплектующих, которые предлагает производитель.<span class="q-gap"> </span>Учитывая многолетний опыт компании bredent, переложенный в систему имплантатов Sky, можно сказать, что эта система даёт великолепные возможности для решения самых сложных задач, начиная от потери одного зуба и заканчивая полной адентией.<span class="q-gap"> </span>Для хирурга также есть линейка имплантатов, предоставляющая выбор под каждый клинический случай.
+            </p>
+            <button type="button" class="spec-toggle">Прочитать отзыв</button>
+          </article>
+
+          <article class="spec-card">
+            <div class="spec-head">
+              <img class="spec-avatar" src="assets/bredent_med/doc-shamray.png" alt="Алексей Николаевич Шамрай" loading="lazy" />
+              <div>
+                <h3>Алексей Николаевич Шамрай</h3>
+                <div class="spec-clinic">Клиника «Дентал-Арт», г. Симферополь</div>
+              </div>
+            </div>
+            <p class="spec-quote">
+              Система не новая, хорошо исследована. Я выбираю bredent в сложных ситуациях, а концепцию Fast&amp;Fixed потому, что прооперировано и запротезировано более 500 пациентов, это несколько тысяч имплантатов, количество не прижившихся имплантатов можно посчитать на пальцах (статистика 0,3%).<span class="q-gap"> </span>Т.е. выбор может основываться на большом количестве удачно решенных ситуаций у пациентов как моих, так и по всему миру.
+            </p>
+            <button type="button" class="spec-toggle">Прочитать отзыв</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. ARTICLES ==================== -->
+    <section class="block block-surface" id="articles">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">База знаний SKY</div>
+          <h2>Статьи</h2>
+          <p>
+            Материалы о выборе имплантационной системы, немедленной нагрузке и современных
+            хирургических протоколах bredent SKY.
+          </p>
+        </div>
+
+        <div class="articles-grid">
+          <a href="copasky.html" class="article-card">
+            <h3>Bone Growth Concept</h3>
+            <p>
+              Имплантат, кость и мягкие ткани как единая система. Разбираем логику субкрестального
+              позиционирования, переключения платформы и формирования стабильной мягкотканной манжеты.
+            </p>
+            <span class="article-link">Читать статью →</span>
+          </a>
+
+          <a href="fast-and-fixed.html" class="article-card accent">
+            <h3>SKY fast &amp; fixed</h3>
+            <p>
+              Путь к немедленной функции. Клиническая логика полнодуговой реабилитации, требования к
+              первичной стабильности и роль согласованной ортопедии.
+            </p>
+            <span class="article-link">Читать статью →</span>
+          </a>
+
+          <a href="sky-titanium.html" class="article-card">
+            <h3>Как выбрать линию SKY под клиническую задачу</h3>
+            <p>
+              Краткий ориентир по copaSKY, blueSKY, narrowSKY, classicSKY и whiteSKY — от
+              анатомических ограничений до эстетических показаний.
+            </p>
+            <span class="article-link">Читать статью →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CLOSING STATEMENT & ARKOM x DENTAL ACADEMY ==================== -->
+    <section class="block block-arkom">
       <div class="container arkom-bridge-grid">
         <div>
           <div class="bridge-logos">
-            <img src="assets/logos/arkom-logo-white.svg" alt="АРКОМ — официальный дистрибьютор" />
+            <img src="assets/logos/arkom-logo-white.svg" alt="АРКОМ" />
             <span class="bridge-x">×</span>
-            <img src="assets/logos/da-logo-white.svg" alt="Dental Academy имени Н.С. Селезневой" />
+            <img src="assets/logos/da-logo-white.svg" alt="Dental Academy" />
           </div>
-
-          <div class="section-head" style="margin-bottom:18px;">
-            <div class="section-kicker">Официальное представительство в России</div>
-            <h2>Немецкие технологии bredent с полной поддержкой АРКОМ и Dental Academy</h2>
+          <div class="section-head" style="margin-bottom:20px;">
+            <div class="section-kicker">SKY · Официальный представитель в России</div>
+            <h2>Комплексное клиническое решение</h2>
             <p>
-              Переход клиники на премиальную имплантационную систему проходит спокойно, когда за
-              поставками, обучением врачей и поддержкой зубных техников стоит команда с 33-летней историей.
+              Система имплантатов bredent SKY сочетает высокую первичную стабильность с широкими
+              протетическими возможностями. Подберите систему, протетику и набор под ваш клинический
+              протокол вместе со специалистом АРКОМ.
             </p>
           </div>
-
-          <div class="bridge-pillars">
-            <div class="bridge-pillar">
-              <strong>Эксклюзивный дистрибьютор bredent medical в РФ с 1993 года</strong>
-              <p>Прямые поставки из Германии, официальные регистрационные удостоверения, собственный склад и представительства в Санкт-Петербурге, Москве, Екатеринбурге, Новосибирске и Краснодаре.</p>
-            </div>
-            <div class="bridge-pillar">
-              <strong>Практическая постановка руки в Dental Academy им. Н.С. Селезневой</strong>
-              <p>30 лет обучения, 70 лекторов, 35 000 врачей-выпускников в 60 городах: курсы по SKY fast &amp; fixed, copaSKY, whiteSKY, BioHPP, живые операции и ежегодный конгресс DENTICON.</p>
-            </div>
-            <div class="bridge-pillar">
-              <strong>Сопровождение первого кейса хирурга и ортопеда</strong>
-              <p>Поможем подобрать оптимальный стартовый набор One for All, подключить CAD/CAM-библиотеки для вашей лаборатории и при необходимости организовать клиническую поддержку.</p>
-            </div>
-          </div>
-
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="https://arkom-org.com/" target="_blank" rel="noopener noreferrer" class="btn btn-cream btn-sm">Интернет-каталог arkom-org.com</a>
-            <a href="https://da-org.ru/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-dark btn-sm">Расписание курсов Dental Academy</a>
+            <a href="arkom-academy.html" class="btn btn-cream btn-sm">АРКОМ × Dental Academy</a>
+            <a href="protocols.html" class="btn btn-ghost-dark btn-sm">Набор SKY и 7 PDF 2026</a>
           </div>
         </div>
 
         <div class="bridge-photos">
-          <figure class="bridge-photo-card wide js-zoomable" data-caption="BREDENT GROUP DAYS в Санкт-Петербурге — совместный конгресс команд bredent (Германия) и АРКОМ (Россия)">
-            <img src="assets/images/bredent-group-days-spb.jpg" alt="Международный конгресс BREDENT GROUP DAYS в Санкт-Петербурге с участием АРКОМ" />
+          <figure class="bridge-photo-card wide js-zoomable" data-caption="BREDENT GROUP DAYS в Санкт-Петербурге — совместный конгресс bredent (Германия) и АРКОМ (Россия)">
+            <img src="assets/images/bredent-group-days-spb.jpg" alt="BREDENT GROUP DAYS Санкт-Петербург АРКОМ" />
             <figcaption class="bridge-photo-cap">BREDENT GROUP DAYS · Санкт-Петербург (АРКОМ × bredent group)</figcaption>
           </figure>
-          <figure class="bridge-photo-card js-zoomable" data-caption="Живая демонстрация клинических протоколов на стенде Dental Academy и АРКОМ">
-            <img src="assets/images/dental-academy-stand.jpg" alt="Стенд Dental Academy и АРКОМ на стоматологической выставке" />
-            <figcaption class="bridge-photo-cap">Практика в Dental Academy</figcaption>
-          </figure>
-          <figure class="bridge-photo-card js-zoomable" data-caption="Выездные сессии и конгрессы с международными лекторами и синхронным переводом">
-            <img src="assets/images/dental-academy-hall.jpg" alt="Полный зал врачей на конференции Dental Academy" />
-            <figcaption class="bridge-photo-cap">Конгрессы и выездные сессии</figcaption>
-          </figure>
         </div>
       </div>
     </section>
 
-    <!-- ==================== B2B REQUEST FORM ==================== -->
-    <section class="block block-surface" id="request">
-      <div class="container contact-grid">
-        <div class="contact-card-dark">
-          <h3>Начните работу с системой SKY без риска и лишних вложений</h3>
-          <p>
-            Оставьте запрос — специалист имплантологического направления АРКОМ свяжется с вами,
-            отправит прайс-лист 2026, полный пакет PDF-протоколов и подберёт стартовую комплектацию
-            под задачи вашей клиники.
-          </p>
-
-          <div class="contact-rows">
-            <div class="contact-row">
-              <span>Бесплатная линия по России</span>
-              <a href="tel:88007002525">8 800 700-25-25</a>
-            </div>
-            <div class="contact-row">
-              <span>Электронная почта (имплантология / заказы)</span>
-              <a href="mailto:info@arkom-org.com">info@arkom-org.com</a>
-            </div>
-            <div class="contact-row">
-              <span>Главный офис и Учебный центр (Санкт-Петербург)</span>
-              <strong>ул. Таллинская, д. 7, лит. А · Dental Academy: ул. Кирочная, д. 64</strong>
-            </div>
-          </div>
-
-          <p style="font-size:12.5px; color:rgba(148,163,184,0.9); margin-bottom:0;">
-            Пн–Пт, 9:00–17:30 (МСК) · Доставка со склада в РФ и работа с клиниками в 60+ городах.
-          </p>
-        </div>
-
-        <div class="form-box">
-          <div id="b2bFormWrap">
-            <div class="form-mode-tabs" role="tablist">
-              <button type="button" class="mode-btn active" data-mode="Запросить прайс и PDF-протоколы 2026">Прайс и PDF 2026</button>
-              <button type="button" class="mode-btn" data-mode="Записаться на консультацию / курс Dental Academy">Демо-кейс / Обучение</button>
-            </div>
-
-            <form id="doctorForm" novalidate>
-              <input type="hidden" id="reqMode" value="Запросить прайс и PDF-протоколы 2026" />
-              <div class="form-grid">
-                <div class="form-group">
-                  <label for="docName">Ваше имя *</label>
-                  <input id="docName" type="text" placeholder="Д-р Александр Соколов" required />
-                </div>
-
-                <div class="form-group">
-                  <label for="docPhone">Телефон или Telegram *</label>
-                  <input id="docPhone" type="text" placeholder="+7 (999) 000-00-00 / @tg" required />
-                </div>
-
-                <div class="form-group">
-                  <label for="docRole">Ваша специализация</label>
-                  <select id="docRole">
-                    <option value="Хирург-имплантолог">Хирург-имплантолог</option>
-                    <option value="Врач-ортопед">Врач-ортопед</option>
-                    <option value="Главный врач / Владелец клиники">Главный врач / Владелец клиники</option>
-                    <option value="Зубной техник / Лаборатория">Зубной техник / Лаборатория</option>
-                    <option value="Руководитель закупок клиники">Руководитель закупок клиники</option>
-                  </select>
-                </div>
-
-                <div class="form-group">
-                  <label for="docSystem">Интересующая линейка</label>
-                  <select id="docSystem">
-                    <option value="Вся система SKY (обзор + прайс 2026)">Вся система SKY (обзор + прайс 2026)</option>
-                    <option value="copaSKY (5,2 мм / Ø3,0–6,0)">copaSKY (5,2 мм / Ø3,0–6,0)</option>
-                    <option value="whiteSKY (Цирконий AL / TL)">whiteSKY (Цирконий AL / TL)</option>
-                    <option value="blueSKY + SKY fast & fixed">blueSKY + SKY fast &amp; fixed</option>
-                    <option value="BioHPP® elegance (ортопедия)">BioHPP® elegance (ортопедия)</option>
-                    <option value="classicSKY">classicSKY</option>
-                    <option value="narrowSKY">narrowSKY</option>
-                    <option value="SKY pro guide (3D-навигация)">SKY pro guide (3D-навигация)</option>
-                    <option value="Полный пакет 7 PDF-протоколов АРКОМ 2026">Полный пакет 7 PDF-протоколов АРКОМ 2026</option>
-                  </select>
-                </div>
-
-                <div class="form-group full">
-                  <label for="docCity">Город и название клиники</label>
-                  <input id="docCity" type="text" placeholder="Например: Москва, клиника «Дентал Эксперт»" />
-                </div>
-
-                <div class="form-group full">
-                  <label for="docComment">Комментарий или клиническая задача (необязательно)</label>
-                  <textarea id="docComment" placeholder="Напишите, какую систему используете сейчас или какие клинические задачи хотите закрыть"></textarea>
-                </div>
-              </div>
-
-              <label class="consent-row">
-                <input type="checkbox" id="docConsent" checked required />
-                <span>Я соглашаюсь на обработку контактных данных ООО «АРКОМ» (152-ФЗ) для предоставления каталога, прайс-листа и консультации специалиста.</span>
-              </label>
-
-              <p class="form-error" id="docError" role="alert"></p>
-
-              <div class="form-submit">
-                <button type="submit" class="btn btn-arkom" id="submitBtn">Отправить запрос в АРКОМ</button>
-              </div>
-            </form>
-          </div>
-
-          <div class="form-success" id="b2bSuccess" aria-live="polite">
-            <div class="success-badge">✓</div>
-            <h3 id="b2bSuccessTitle" style="font-size:21px; margin-bottom:8px;">Запрос сформирован!</h3>
-            <p id="b2bSuccessText" style="font-size:14.5px; color:var(--text-body); margin-bottom:18px; line-height:1.55;">
-              Специалист имплантологического отдела АРКОМ подготовит материалы и свяжется с вами.
+    <!-- ==================== 8. FINAL CTA ==================== -->
+    <section class="block block-obsidian" style="padding: 72px 0;">
+      <div class="container">
+        <div class="cta-band" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,249,199,0.22);">
+          <div>
+            <h2 style="font-size: clamp(26px, 3vw, 36px); font-weight: 800; color: var(--white); margin-bottom: 10px; line-height: 1.15;">
+              Система начинается с&nbsp;клинической задачи.
+            </h2>
+            <p style="font-size: 16px; color: rgba(226, 232, 240, 0.88); max-width: 640px;">
+              Подберите имплантационную систему, протетику и набор под ваш клинический протокол вместе со специалистом АРКОМ.
             </p>
-            <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:10px;">
-              <a id="b2bMailto" href="#" class="btn btn-arkom btn-sm">Отправить письмо в АРКОМ</a>
-              <a href="tel:88007002525" class="btn btn-outline btn-sm">Позвонить 8 800 700-25-25</a>
-              <button type="button" class="btn btn-outline btn-sm" id="b2bReset">Новый запрос</button>
-            </div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="tel:+78007002525" class="btn btn-cream">8 800 700-25-25</a>
+            <a href="https://www.arkom-org.com/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-dark">arkom-org.com</a>
+            <button type="button" class="btn btn-magenta" data-callback-open>Консультация</button>
           </div>
         </div>
       </div>
     </section>
+
   </main>
 
   <!-- ==================== FOOTER ==================== -->
@@ -1430,41 +569,78 @@
             <img src="assets/logos/arkom-logo-white.svg" alt="АРКОМ" />
           </div>
           <p style="font-size:13px; line-height:1.6;">
-            Официальный информационный портал имплантационной системы <strong>bredent medical SKY</strong>
-            для хирургов-имплантологов и врачей-ортопедов. Эксклюзивный дистрибьютор на территории
-            Российской Федерации — <strong>ООО «АРКОМ»</strong>.
+            Официальный портал имплантационной системы <strong>bredent medical SKY</strong>
+            для хирургов, ортопедов и зубных техников (ассортимент каталога АРКОМ 2026).
+            Эксклюзивный дистрибьютор в России — <strong>ООО «АРКОМ»</strong>.
           </p>
+          <div class="social-pills">
+            <a class="social-pill" href="https://vk.com/bredent_medical" target="_blank" rel="noopener noreferrer">VK</a>
+            <a class="social-pill" href="https://t.me/arkomst" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a class="social-pill" href="https://wa.me/79118459965" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          </div>
         </div>
 
         <div class="footer-col">
-          <h4>Линейки каталога 2026</h4>
+          <h4>Разделы сайта</h4>
           <ul>
-            <li><a href="#lineups" data-jump-tab="copasky">copaSKY (5,2 мм и Ø 3,0 мм)</a></li>
-            <li><a href="#lineups" data-jump-tab="bluesky">blueSKY и SKY fast &amp; fixed</a></li>
-            <li><a href="#lineups" data-jump-tab="classicsky">classicSKY и narrowSKY</a></li>
-            <li><a href="#whitesky">whiteSKY Alveo Line &amp; Tissue Line</a></li>
-            <li><a href="#prosthetics">Ортопедия BioHPP® elegance и uni.cone</a></li>
+            <li><a href="copasky.html">copaSKY (5,2 мм и Ø 3,0 мм)</a></li>
+            <li><a href="sky-titanium.html">blueSKY · classicSKY · narrowSKY</a></li>
+            <li><a href="whitesky.html">whiteSKY Alveo Line &amp; Tissue Line</a></li>
+            <li><a href="biohpp.html">Ортопедия BioHPP® elegance</a></li>
+            <li><a href="fast-and-fixed.html">SKY fast &amp; fixed и SKY uni.cone</a></li>
+            <li><a href="protocols.html">Набор SKY, протоколы и SKY pro guide</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Экосистема АРКОМ</h4>
+          <h4>Контакты и экосистема</h4>
           <ul>
-            <li><a href="https://arkom-org.com/" target="_blank" rel="noopener noreferrer">Основной сайт arkom-org.com</a></li>
-            <li><a href="https://da-org.ru/" target="_blank" rel="noopener noreferrer">Учебный центр Dental Academy</a></li>
-            <li><a href="https://vk.com/bredent_medical" target="_blank" rel="noopener noreferrer">ВКонтакте: bredent medical РФ</a></li>
-            <li><a href="tel:88007002525">8 800 700-25-25</a></li>
+            <li><a href="tel:+78007002525"><strong>8 800 700-25-25</strong> (бесплатно по РФ)</a></li>
+            <li><a href="mailto:ryudin@arkom-org.com">ryudin@arkom-org.com</a></li>
             <li><a href="mailto:info@arkom-org.com">info@arkom-org.com</a></li>
+            <li><a href="arkom-academy.html">О компании: АРКОМ × Dental Academy</a></li>
+            <li><a href="https://www.arkom-org.com/" target="_blank" rel="noopener noreferrer">Каталог arkom-org.com</a></li>
+            <li><a href="https://da-org.ru/" target="_blank" rel="noopener noreferrer">Учебный центр da-org.ru</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>ООО «АРКОМ» · ИНН 7806597057 · ОГРН 1227800040566 · Предназначено исключительно для специалистов здравоохранения.</span>
-        <span>Производитель: bredent medical GmbH &amp; Co. KG (Senden, Germany)</span>
+        <span>Информация предназначена для стоматологов и зубных техников. Перед применением сверяйтесь с актуальной инструкцией производителя.</span>
+        <span>© 2026 / bredent medical · ООО «АРКОМ» (ИНН 7806597057)</span>
       </div>
     </div>
   </footer>
+
+  <!-- ==================== CALLBACK MODAL ("Консультация") ==================== -->
+  <div class="cb-modal" id="cbModal" aria-hidden="true" role="dialog" aria-labelledby="cbTitle">
+    <div class="cb-dialog">
+      <button class="cb-close" id="cbClose" type="button" aria-label="Закрыть">&times;</button>
+      <h2 id="cbTitle">Заказать обратный звонок</h2>
+      <p>Оставьте номер телефона — перезвоним в рабочее время.</p>
+      <form id="cbForm" novalidate>
+        <div class="form-group">
+          <label for="cbPhone">Номер телефона или Telegram *</label>
+          <input id="cbPhone" type="tel" placeholder="+7 (___) ___-__-__" required />
+        </div>
+        <p class="form-error" id="cbError" role="alert"></p>
+        <div class="form-submit">
+          <button type="submit" class="btn btn-arkom">Жду звонка</button>
+        </div>
+      </form>
+      <div class="form-success" id="cbSuccess" aria-live="polite">
+        <div class="success-badge">✓</div>
+        <h3 style="font-size:19px; margin-bottom:8px;">Запрос подготовлен</h3>
+        <p style="font-size:14px; color:var(--text-body); margin-bottom:16px;">
+          Нажмите «Отправить в АРКОМ» или позвоните напрямую по линии <strong>8 800 700-25-25</strong>.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px;">
+          <a id="cbMailto" href="#" class="btn btn-arkom btn-sm">Отправить в АРКОМ</a>
+          <a href="tel:+78007002525" class="btn btn-outline btn-sm">Позвонить</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- ==================== LIGHTBOX ==================== -->
   <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Просмотр изображения">

@@ -15,10 +15,27 @@
     });
   }
 
-  // 2. Implant Lineup Tabs
+  // Dropdown click support on touch/desktop
+  document.querySelectorAll(".nav-dropdown-trigger").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      const parent = btn.closest(".nav-dropdown");
+      document.querySelectorAll(".nav-dropdown").forEach((d) => {
+        if (d !== parent) d.classList.remove("open");
+      });
+      if (parent) parent.classList.toggle("open");
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".nav-dropdown")) {
+      document.querySelectorAll(".nav-dropdown").forEach((d) => d.classList.remove("open"));
+    }
+  });
+
+  // 2. Implant Lineup Tabs (if present on sky-titanium.html or index.html)
   const tabs = document.querySelectorAll(".line-tab");
   const panels = document.querySelectorAll(".line-panel");
-
   const activateTab = (tabKey) => {
     tabs.forEach((t) => {
       const active = t.dataset.tab === tabKey;
@@ -29,61 +46,49 @@
       p.classList.toggle("active", p.id === `panel-${tabKey}`);
     });
   };
-
   tabs.forEach((tab) => {
     tab.addEventListener("click", () => activateTab(tab.dataset.tab));
   });
 
-  // Jump buttons from Clinical Task Navigator & Footer
-  document.querySelectorAll("[data-jump-tab]").forEach((el) => {
-    el.addEventListener("click", (e) => {
-      const targetTab = el.dataset.jumpTab;
-      if (targetTab) {
-        activateTab(targetTab);
-        const section = document.getElementById("lineups");
-        if (section) {
-          e.preventDefault();
-          section.scrollIntoView({ behavior: "smooth" });
-        }
-      }
-    });
-  });
-
-  // 3. Pre-select system in B2B form from any CTA button
+  // URL param pre-selection on contacts.html (?system=...&mode=...)
+  const params = new URLSearchParams(window.location.search);
+  const systemParam = params.get("system");
+  const modeParam = params.get("mode");
   const systemSelect = document.getElementById("docSystem");
-  document.querySelectorAll(".js-select-system").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const val = btn.dataset.system;
-      if (systemSelect && val) {
-        systemSelect.value = val;
+  if (systemSelect && systemParam) {
+    for (const opt of systemSelect.options) {
+      if (opt.value.toLowerCase().includes(systemParam.toLowerCase())) {
+        systemSelect.value = opt.value;
+        break;
       }
-      const reqSection = document.getElementById("request");
-      if (reqSection) {
-        reqSection.scrollIntoView({ behavior: "smooth" });
-      }
-    });
-  });
+    }
+  }
 
-  // 4. Form Mode Switcher (Price/PDF vs Demo/Academy)
+  // 3. Form Mode Switcher
   const modeBtns = document.querySelectorAll(".mode-btn");
   const reqModeInput = document.getElementById("reqMode");
   const submitBtn = document.getElementById("submitBtn");
 
+  const setMode = (btn) => {
+    modeBtns.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    const mode = btn.dataset.mode;
+    if (reqModeInput) reqModeInput.value = mode;
+    if (submitBtn) {
+      submitBtn.textContent = mode.includes("Обучение") || mode.includes("Dental")
+        ? "Записаться на консультацию / обучение"
+        : "Получить прайс и PDF-протоколы 2026";
+    }
+  };
+
   modeBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      modeBtns.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      const mode = btn.dataset.mode;
-      if (reqModeInput) reqModeInput.value = mode;
-      if (submitBtn) {
-        submitBtn.textContent = mode.includes("Обучение") || mode.includes("Dental")
-          ? "Записаться на консультацию / обучение"
-          : "Получить прайс и PDF-протоколы 2026";
-      }
-    });
+    btn.addEventListener("click", () => setMode(btn));
+    if (modeParam && btn.dataset.mode.toLowerCase().includes(modeParam.toLowerCase())) {
+      setMode(btn);
+    }
   });
 
-  // 5. B2B Doctor Form Submission
+  // 4. B2B Doctor Form Submission
   const form = document.getElementById("doctorForm");
   const formWrap = document.getElementById("b2bFormWrap");
   const successBox = document.getElementById("b2bSuccess");
@@ -129,11 +134,11 @@
         city ? `Город / клиника: ${city}` : "",
         comment ? `Комментарий: ${comment}` : "",
         "",
-        "Заявка с официального продуктового сайта bredent SKY × АРКОМ."
+        "Заявка с официального сайта bredent SKY × АРКОМ."
       ].filter(Boolean);
 
       if (mailtoBtn) {
-        mailtoBtn.href = `mailto:info@arkom-org.com?subject=${subject}&body=${encodeURIComponent(lines.join("\n"))}`;
+        mailtoBtn.href = `mailto:ryudin@arkom-org.com,info@arkom-org.com?subject=${subject}&body=${encodeURIComponent(lines.join("\n"))}`;
       }
       if (successTitle) successTitle.textContent = `${name}, запрос подготовлен!`;
       if (successText) {
@@ -153,7 +158,66 @@
     });
   }
 
-  // 6. Photo Lightbox
+  // 5. Specialist testimonial expand/collapse
+  document.querySelectorAll(".spec-toggle").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const card = btn.closest(".spec-card");
+      if (!card) return;
+      const expanded = card.classList.toggle("expanded");
+      btn.textContent = expanded ? "Свернуть" : "Прочитать отзыв";
+    });
+  });
+
+  // 6. Callback modal ("Консультация")
+  const cbModal = document.getElementById("cbModal");
+  const cbClose = document.getElementById("cbClose");
+  const cbForm = document.getElementById("cbForm");
+  const cbSuccess = document.getElementById("cbSuccess");
+  const cbError = document.getElementById("cbError");
+
+  const closeCb = () => {
+    if (!cbModal) return;
+    cbModal.classList.remove("open");
+    cbModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  };
+
+  document.querySelectorAll("[data-callback-open]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (!cbModal) return;
+      cbModal.classList.add("open");
+      cbModal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+  if (cbClose) cbClose.addEventListener("click", closeCb);
+  if (cbModal) {
+    cbModal.addEventListener("click", (e) => {
+      if (e.target === cbModal) closeCb();
+    });
+  }
+
+  if (cbForm) {
+    cbForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const phone = document.getElementById("cbPhone").value.trim();
+      if (!phone) {
+        cbError.textContent = "Укажите, пожалуйста, номер телефона или Telegram.";
+        cbError.classList.add("visible");
+        return;
+      }
+      cbError.classList.remove("visible");
+      const mail = document.getElementById("cbMailto");
+      if (mail) {
+        mail.href = `mailto:ryudin@arkom-org.com,info@arkom-org.com?subject=${encodeURIComponent("Обратный звонок: bredent SKY")}&body=${encodeURIComponent("Телефон / Telegram: " + phone + "\nЗаявка на консультацию по системе bredent SKY.")}`;
+      }
+      cbForm.style.display = "none";
+      cbSuccess.classList.add("visible");
+    });
+  }
+
+  // 7. Photo Lightbox
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightboxImg");
   const lightboxCap = document.getElementById("lightboxCap");
@@ -186,6 +250,9 @@
     });
   }
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeLb();
+    if (e.key === "Escape") {
+      closeLb();
+      closeCb();
+    }
   });
 })();
