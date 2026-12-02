@@ -975,6 +975,165 @@ textarea {
 
 .article-card.accent .article-link { color: var(--white); }
 
+/* ==================== CLINICAL CASES & DOWNLOAD CENTER ==================== */
+.cases-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.case-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.case-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.case-photo {
+  height: 185px;
+  background: #080b12;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.case-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.case-card:hover .case-photo img {
+  transform: scale(1.04);
+}
+
+.case-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.case-meta {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--magenta);
+}
+
+.case-body h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--obsidian);
+  line-height: 1.3;
+}
+
+.case-body p {
+  font-size: 13.5px;
+  color: var(--text-body);
+  line-height: 1.5;
+}
+
+.case-link {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--steel-dark);
+}
+
+.cad-banner {
+  background: linear-gradient(135deg, #071333 0%, #162b66 60%, #1d3880 100%);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 32px 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 34px;
+  border: 1px solid rgba(255, 249, 199, 0.24);
+}
+
+.cad-banner h2 {
+  font-size: clamp(22px, 2.5vw, 30px);
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: var(--white);
+}
+
+.cad-banner p {
+  font-size: 15px;
+  color: rgba(226, 232, 240, 0.88);
+  max-width: 680px;
+  line-height: 1.58;
+}
+
+.dl-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.dl-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-sm);
+}
+
+.dl-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dl-size {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.dl-card h3 {
+  font-size: 18.5px;
+  font-weight: 800;
+  color: var(--obsidian);
+  line-height: 1.25;
+}
+
+.dl-card p {
+  font-size: 14px;
+  color: var(--text-body);
+  line-height: 1.55;
+}
+
+.dl-actions {
+  margin-top: auto;
+  padding-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
 /* ==================== CALLBACK MODAL ==================== */
 .cb-modal {
   position: fixed;
@@ -2674,6 +2833,7 @@ section.block-arkom {
   .tasks-grid,
   .hub-grid,
   .metric-four-grid,
+  .cases-grid,
   .experts-grid,
   .articles-grid,
   .pdf-grid,
@@ -2794,6 +2954,8 @@ section.block-arkom {
   .tasks-grid,
   .hub-grid,
   .metric-four-grid,
+  .cases-grid,
+  .dl-grid,
   .five-lines-grid,
   .specialists-grid,
   .articles-grid,
