@@ -163,24 +163,36 @@ textarea {
   color: var(--arkom-red);
 }
 
-/* ==================== STICKY FLOATING MAIN HEADER ==================== */
-.site-header {
-  position: sticky;
-  position: -webkit-sticky;
-  top: 0;
-  z-index: 300;
-  background: rgba(8, 11, 18, 0.94);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
-  color: var(--white);
-  transition: background 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+/* ==================== FLOATING HEADER (FIXED ON SCROLL) ==================== */
+.header-spacer {
+  display: none;
+  height: 71px;
 }
 
-.site-header.scrolled {
-  background: rgba(5, 7, 11, 0.97);
-  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.38);
-  border-bottom-color: rgba(255, 249, 199, 0.22);
+.header-spacer.active {
+  display: block;
+}
+
+.site-header {
+  position: relative;
+  z-index: 400;
+  width: 100%;
+  background: rgba(8, 11, 18, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+  color: var(--white);
+  transition: box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+}
+
+.site-header.is-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(5, 7, 11, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.42);
+  border-bottom-color: rgba(255, 249, 199, 0.26);
 }
 
 .header-inner {
@@ -2937,6 +2949,10 @@ section.block-arkom {
 
   .header-inner {
     height: 62px;
+  }
+
+  .header-spacer {
+    height: 63px;
   }
 
   .nav-links.open {

@@ -1,12 +1,21 @@
 (() => {
-  // 0. Floating sticky header elevation on scroll
+  // 0. Bulletproof floating header (fixed on scroll past top co-branding strip)
   const siteHeader = document.getElementById("siteHeader");
+  const cobrandBar = document.querySelector(".cobrand-bar");
+  const headerSpacer = document.getElementById("headerSpacer");
   if (siteHeader) {
-    const onScroll = () => {
-      siteHeader.classList.toggle("scrolled", window.scrollY > 40);
+    const syncHeader = () => {
+      const triggerY = cobrandBar ? cobrandBar.offsetHeight : 44;
+      const shouldFix = window.scrollY >= triggerY;
+      siteHeader.classList.toggle("is-fixed", shouldFix);
+      if (headerSpacer) {
+        headerSpacer.classList.toggle("active", shouldFix);
+        if (shouldFix) headerSpacer.style.height = `${siteHeader.offsetHeight}px`;
+      }
     };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
+    window.addEventListener("scroll", syncHeader, { passive: true });
+    window.addEventListener("resize", syncHeader, { passive: true });
+    syncHeader();
   }
 
   // 1. Mobile navigation drawer
