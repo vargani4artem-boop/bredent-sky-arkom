@@ -788,15 +788,19 @@ textarea {
 .task-photo-box {
   height: 148px;
   margin: -26px -26px 8px;
+  padding: 6px 8px;
   overflow: hidden;
-  background: #0b0f17;
+  background: #000000;
   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .task-photo-box img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 0.45s ease;
 }
 
