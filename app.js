@@ -96,7 +96,7 @@
     if (submitBtn) {
       submitBtn.textContent = mode.includes("Обучение") || mode.includes("Dental")
         ? "Записаться на консультацию / обучение"
-        : "Получить прайс и PDF-протоколы 2026";
+        : "Получить прайс и PDF-протоколы";
     }
   };
 
@@ -161,7 +161,7 @@
       }
       if (successTitle) successTitle.textContent = `${name}, запрос подготовлен!`;
       if (successText) {
-        successText.textContent = `Вы выбрали: ${system}. Нажмите «Отправить письмо в АРКОМ» или позвоните на бесплатную линию 8 800 700-25-25 — специалист имплантологического отдела оперативно вышлет прайс и PDF-протоколы 2026.`;
+        successText.textContent = `Вы выбрали: ${system}. Нажмите «Отправить письмо в АРКОМ» или позвоните на бесплатную линию 8 800 700-25-25 — специалист имплантологического отдела оперативно вышлет прайс и PDF-протоколы.`;
       }
 
       formWrap.style.display = "none";
@@ -186,6 +186,23 @@
       btn.textContent = expanded ? "Свернуть" : "Прочитать отзыв";
     });
   });
+
+  // 5b. Article topic filter on articles.html
+  const artFilters = document.querySelectorAll(".art-filter-btn");
+  const artCards = document.querySelectorAll(".dzen-card");
+  if (artFilters.length && artCards.length) {
+    artFilters.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        artFilters.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const cat = btn.dataset.cat;
+        artCards.forEach((card) => {
+          const match = cat === "all" || card.dataset.cat === cat;
+          card.style.display = match ? "flex" : "none";
+        });
+      });
+    });
+  }
 
   // 6. Callback modal ("Консультация")
   const cbModal = document.getElementById("cbModal");

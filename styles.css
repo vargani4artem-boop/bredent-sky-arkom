@@ -230,7 +230,7 @@ textarea {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 14px;
 }
 
 .nav-links > a,
@@ -655,11 +655,11 @@ textarea {
   position: relative;
   display: flex;
   align-items: center;
-  min-height: 640px;
+  min-height: 520px;
   background: #000000;
   color: var(--white);
   overflow: hidden;
-  padding: 58px 0 64px;
+  padding: 52px 0 118px;
 }
 
 .hero__media {
@@ -716,11 +716,22 @@ textarea {
   margin-top: 26px;
 }
 
-/* ==================== 4 METRIC ADVANTAGE CARDS ==================== */
+/* ==================== 4 METRIC ADVANTAGE CARDS (OVERLAPPING HERO) ==================== */
+.advantages-strip {
+  padding: 0 0 42px;
+  background: var(--surface);
+}
+
 .metric-four-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
+}
+
+.metric-four-grid--overlap {
+  margin-top: -76px;
+  position: relative;
+  z-index: 6;
 }
 
 .metric-adv-card {
@@ -728,11 +739,11 @@ textarea {
   border: 1px solid var(--border);
   border-top: 4px solid var(--steel);
   border-radius: var(--radius-md);
-  padding: 24px 22px;
+  padding: 22px 22px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  box-shadow: var(--shadow-sm);
+  gap: 9px;
+  box-shadow: 0 14px 36px rgba(5, 7, 11, 0.12);
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
 
@@ -1164,6 +1175,99 @@ textarea {
   align-items: center;
 }
 
+/* ==================== ARTICLES PAGE (DZEN BREDENT) ==================== */
+.art-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.art-filter-btn {
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--white);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-body);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.art-filter-btn:hover {
+  border-color: var(--steel);
+  color: var(--obsidian);
+}
+
+.art-filter-btn.active {
+  background: var(--obsidian);
+  border-color: var(--obsidian);
+  color: var(--bredent-cream);
+}
+
+.dzen-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.dzen-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.dzen-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: #b9c9dc;
+}
+
+.dzen-card h3 {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: var(--obsidian);
+  line-height: 1.32;
+}
+
+.dzen-card p {
+  font-size: 13.5px;
+  color: var(--text-body);
+  line-height: 1.55;
+}
+
+.dzen-card-foot {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--arkom-navy);
+}
+
+.dzen-card:hover .dzen-card-foot {
+  color: var(--magenta);
+}
+
+@media (max-width: 1080px) {
+  .dzen-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 720px) {
+  .dzen-grid { grid-template-columns: 1fr; }
+}
+
 /* ==================== CALLBACK MODAL ==================== */
 .cb-modal {
   position: fixed;
@@ -1423,7 +1527,7 @@ textarea {
 
 /* ==================== SECTIONS SHARED ==================== */
 section.block {
-  padding: 86px 0;
+  padding: 48px 0;
   scroll-margin-top: 78px;
 }
 
@@ -1443,7 +1547,7 @@ section.block-arkom {
 
 .section-head {
   max-width: 780px;
-  margin-bottom: 44px;
+  margin-bottom: 26px;
 }
 
 .section-kicker {
@@ -2969,8 +3073,16 @@ section.block-arkom {
   }
 
   .hero--video {
-    min-height: 540px;
-    padding: 40px 0 48px;
+    min-height: 430px;
+    padding: 36px 0 88px;
+  }
+
+  .metric-four-grid--overlap {
+    margin-top: -46px;
+  }
+
+  .advantages-strip {
+    padding: 0 0 32px;
   }
 
   .hero--video h1 {
@@ -3016,7 +3128,7 @@ section.block-arkom {
   }
 
   section.block {
-    padding: 60px 0;
+    padding: 36px 0;
   }
 
   .line-panel-head,
