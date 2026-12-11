@@ -19,7 +19,7 @@
   <div class="cobrand-bar">
     <div class="container cobrand-inner">
       <div class="cobrand-left">
-        <a href="index.html" aria-label="bredent medical — на главную">
+        <a href="index.html" class="cobrand-bredent-badge" aria-label="bredent medical — на главную">
           <img
             class="cobrand-bredent-logo"
             src="assets/logos/bredent-medical-logo.png"
@@ -31,7 +31,7 @@
       <div class="cobrand-right">
         <a href="arkom-academy.html" class="cobrand-arkom-pill" title="Официальный эксклюзивный дистрибьютор в России">
           <span>Эксклюзивный дистрибьютор в РФ</span>
-          <img src="assets/logos/arkom-logo-dark.svg" alt="АРКОМ" />
+          <img src="assets/logos/arkom-logo-white.svg" alt="АРКОМ" />
         </a>
         <a href="tel:88007002525" class="cobrand-phone">8 800 700-25-25</a>
       </div>
@@ -398,7 +398,7 @@
 
         <div class="cases-grid">
           <article class="case-card">
-            <div class="case-photo js-zoomable" style="background:#f4f6f9;" data-caption="copaSKY: рентген-контроль спустя 4 года и 8 месяцев — прирост костной ткани над обратным конусом">
+            <div class="case-photo case-photo--lightplate js-zoomable" data-caption="copaSKY: рентген-контроль спустя 4 года и 8 месяцев — прирост костной ткани над обратным конусом">
               <img src="assets/images/copasky-xray-4y8m.jpg" alt="Рентген-контроль copaSKY через 4 года 8 месяцев" style="object-fit:contain;" />
             </div>
             <div class="case-body">
@@ -434,7 +434,7 @@
           </article>
 
           <article class="case-card">
-            <div class="case-photo js-zoomable" style="background:#f4f6f9;" data-caption="SKY fast & fixed: несъёмный мост на 4–6 имплантатах за 1 день с боковой фиксацией 4,0 мм">
+            <div class="case-photo case-photo--lightplate js-zoomable" data-caption="SKY fast & fixed: несъёмный мост на 4–6 имплантатах за 1 день с боковой фиксацией 4,0 мм">
               <img src="assets/images/sky-fast-fixed-arch.jpg" alt="Полнодуговая реабилитация SKY fast & fixed" style="object-fit:contain;" />
             </div>
             <div class="case-body">
@@ -527,7 +527,7 @@
               Научные публикации, отдалённые клинические наблюдения и протоколы из официального канала bredent | SKY Implant system.
             </p>
           </div>
-          <a href="articles.html" class="btn btn-arkom btn-sm">Все статьи (15) →</a>
+          <a href="articles.html" class="btn btn-ghost-dark btn-sm">Все статьи (15) →</a>
         </div>
 
         <div class="articles-grid">
@@ -539,7 +539,7 @@
             <span class="article-link">Читать статью в Дзен ↗</span>
           </a>
 
-          <a href="https://dzen.ru/a/aZg0qkWlw31pMhHY" target="_blank" rel="noopener noreferrer" class="article-card accent">
+          <a href="https://dzen.ru/a/aZg0qkWlw31pMhHY" target="_blank" rel="noopener noreferrer" class="article-card">
             <h3>Немедленная нагрузка при адентии челюсти: клиническое исследование</h3>
             <p>
               Долгосрочная стабильность прямых и наклонных имплантатов (170 имплантатов, 23 пациента) с немедленным временным мостом и постоянной ортопедией.
@@ -591,21 +591,19 @@
     </section>
 
     <!-- ==================== 8. FINAL CTA ==================== -->
-    <section class="block block-obsidian" style="padding: 54px 0;">
+    <section class="block block-obsidian" style="padding: 44px 0 54px;">
       <div class="container">
-        <div class="cta-band" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,249,199,0.22);">
+        <div class="cta-band">
           <div>
-            <h2 style="font-size: clamp(26px, 3vw, 36px); font-weight: 800; color: var(--white); margin-bottom: 10px; line-height: 1.15;">
-              Система начинается с&nbsp;клинической задачи.
-            </h2>
-            <p style="font-size: 16px; color: rgba(226, 232, 240, 0.88); max-width: 640px;">
+            <h2>Система начинается с&nbsp;клинической задачи.</h2>
+            <p>
               Подберите имплантационную систему, протетику и набор под ваш клинический протокол вместе со специалистом АРКОМ.
             </p>
           </div>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="tel:+78007002525" class="btn btn-cream">8 800 700-25-25</a>
+            <a href="tel:+78007002525" class="btn btn-ghost-dark">8 800 700-25-25</a>
             <a href="downloads.html" class="btn btn-ghost-dark">Скачать каталоги и CAD/CAM</a>
-            <button type="button" class="btn btn-magenta" data-callback-open>Консультация</button>
+            <button type="button" class="btn btn-cream" data-callback-open>Консультация</button>
           </div>
         </div>
       </div>
@@ -684,7 +682,7 @@
         </div>
         <p class="form-error" id="cbError" role="alert"></p>
         <div class="form-submit">
-          <button type="submit" class="btn btn-arkom">Жду звонка</button>
+          <button type="submit" class="btn btn-cream">Жду звонка</button>
         </div>
       </form>
       <div class="form-success" id="cbSuccess" aria-live="polite">
@@ -694,8 +692,8 @@
           Нажмите «Отправить в АРКОМ» или позвоните напрямую по линии <strong>8 800 700-25-25</strong>.
         </p>
         <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px;">
-          <a id="cbMailto" href="#" class="btn btn-arkom btn-sm">Отправить в АРКОМ</a>
-          <a href="tel:+78007002525" class="btn btn-outline btn-sm">Позвонить</a>
+          <a id="cbMailto" href="#" class="btn btn-cream btn-sm">Отправить в АРКОМ</a>
+          <a href="tel:+78007002525" class="btn btn-ghost-dark btn-sm">Позвонить</a>
         </div>
       </div>
     </div>
