@@ -615,6 +615,28 @@ textarea {
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition), background var(--transition);
 }
 
+.metric-adv-card--hero {
+  padding-top: 34px;
+}
+
+.metric-adv-benefit {
+  position: absolute;
+  top: 13px;
+  right: 16px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: rgba(232, 242, 252, 0.9);
+  line-height: 1;
+  pointer-events: none;
+  transition: color var(--transition);
+}
+
+.metric-adv-card:hover .metric-adv-benefit {
+  color: var(--bredent-cream);
+}
+
 .metric-adv-card:hover {
   transform: translateY(-4px);
   background: var(--glass-bg-hover);
@@ -2759,6 +2781,72 @@ section.block-obsidian {
   color: var(--bredent-cream);
 }
 
+.case-stage-trio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.case-stage-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-top-color: var(--glass-top);
+  border-radius: 16px;
+  box-shadow: var(--glass-shadow);
+  cursor: zoom-in;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.case-stage-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(168, 225, 246, 0.5);
+}
+
+.case-stage-card img {
+  width: 100%;
+  height: 215px;
+  object-fit: cover;
+}
+
+.case-stage-card figcaption {
+  padding: 12px 14px;
+  font-size: 13px;
+  color: var(--text-body);
+  line-height: 1.45;
+  border-top: 1px solid rgba(184, 197, 212, 0.16);
+}
+
+.case-stage-card figcaption strong {
+  display: block;
+  color: var(--white);
+  font-size: 13.5px;
+  margin-bottom: 2px;
+}
+
+.protocols-cta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-top-color: var(--glass-top);
+  box-shadow: var(--glass-shadow);
+  margin-bottom: 36px;
+}
+
+.protocols-cta-bar p {
+  font-size: 14px;
+  color: var(--text-body);
+  max-width: 560px;
+}
+
 /* ==================== RESPONSIVE ==================== */
 @media (max-width: 1080px) {
   .page-hero-grid,
@@ -2924,7 +3012,8 @@ section.block-obsidian {
   .check-grid,
   .clean-sem-grid,
   .timeline-grid,
-  .platform-grid {
+  .platform-grid,
+  .case-stage-trio {
     grid-template-columns: 1fr;
   }
 
